@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport"
+      content="width=device-width,initial-scale=1">
+
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#17130e">
+<title>Gielinor Wayfinder — World Map</title>
+
+<link rel="stylesheet" href="data/map/leaflet/leaflet.css">
+
+<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="css/pages/map.css">
+</head>
+
+<body>
+<nav id="site-nav" aria-label="Primary navigation">
+<a class="site-brand" href="index.html">⚔ Gielinor Wayfinder</a>
+<a href="character.html">🧙 Character</a><a href="quests.html">⚔ Quests</a>
+<a href="progress.html">📈 Progress</a>
+<a href="goals.html">🎯 Goals</a>
+<a href="map.html">🗺 Map</a><a href="crafting.html">🔨 Crafting</a>
+<details class="nav-menu"><summary>📚 Encyclopedia</summary><div class="nav-menu-panel"><a href="monsters.html">☠ Monsters</a><a href="bosses.html">👑 Bosses</a><a href="items.html">🛡 Items</a><a href="npcs.html">👤 NPCs</a></div></details>
+<details class="nav-menu"><summary>🧮 Calculators</summary><div class="nav-menu-panel"><a href="calculators.html">🧮 Calculators</a><a href="combat-stats.html">⚔ Combat</a><a href="skill-stats.html">📈 Skill</a><a href="drop-stats.html">📊 Drop Stats</a><a href="drop-time.html">🎯 Drop Time</a></div></details>
+</nav><div id="app-tools-host" aria-label="Application tools"><div id="app-tools" class="app-tools" aria-label="Search and application tools">
+<div class="app-search-row"><input id="globalSearch" type="search" autocomplete="off" placeholder="Items, monsters, NPCs, quests..." aria-label="Search the encyclopedia"><button type="button" class="global-search-submit">Search</button></div>
+<div id="globalSearchResults" class="global-search-results" role="listbox" aria-label="Search results"></div>
+<div class="app-tool-actions"><a href="index.html">⌂ Home</a><button type="button" id="installApp" hidden>Install app</button><button type="button" data-action="export-player">Export player</button><label class="button-like">Import player<input type="file" accept="application/json,.json" hidden></label><span id="offlineStatus" class="offline-status">Checking offline support…</span></div>
+</div></div>
+
+
+<button id="mapToolsToggle" type="button" aria-controls="mapTools" aria-expanded="false">☰ Map tools</button>
+
+<aside id="mapTools" aria-label="Map tools" hidden>
+ <div id="toolbar">
+  <label class="sr-only" for="search">Search locations</label>
+  <input id="search" type="search" placeholder="Search locations..." autocomplete="off">
+  <select id="plane" aria-label="Map floor">
+   <option value="0">Surface</option>
+   <option value="1">Plane 1</option>
+   <option value="2">Plane 2</option>
+   <option value="3">Plane 3</option>
+  </select>
+ </div>
+ <div id="results"></div>
+ <div id="info"></div>
+ <div id="legend">
+  <button id="legendHeader" type="button" aria-expanded="true">🗺️ Map Key <span aria-hidden="true">▼</span></button>
+  <div id="legendBody">
+   <label class="sr-only" for="legendSearch">Search legend</label>
+   <input id="legendSearch" type="search" placeholder="Search legend...">
+   <div id="legendContent"></div>
+   <button id="legendClear" type="button">Clear markers</button>
+  </div>
+ </div>
+</aside>
+<div id="map"></div>
+
+<script src="data/map/leaflet/leaflet.js"></script>
+<script src="data/map/locations.js?v=2"></script>
+<script src="data/map/npcs.js?v=2"></script>
+<script src="data/map/monsters.js?v=2"></script>
+<script src="data/map/shops.js"></script>
+
+<script src="js/pages/map.js"></script>
+
+<script type="module" src="js/bootstrap.js?v=42"></script>
+</body>
+</html>

@@ -1,0 +1,54 @@
+{
+  "formatVersion": 2,
+  "generatedBy": "Pass 17-25 compact platform audit",
+  "counts": {
+    "items": 12001,
+    "monsters": 3098,
+    "npcs": 1668,
+    "quests": 200
+  },
+  "detailFiles": {
+    "items": 12003,
+    "monsters": 3100,
+    "npcs": 1669
+  },
+  "searchRecords": 16967,
+  "relationshipKeys": {
+    "monsterDrops": 2686,
+    "itemSources": 258
+  },
+  "knowledge": {
+    "entities": 16970,
+    "edges": 52672,
+    "searchRecords": 16967,
+    "questDependencyRecords": 200
+  },
+  "generatedArtifacts": [
+    "catalog-manifest.json",
+    "quality-report.json",
+    "knowledge/index.json",
+    "knowledge/search-index.json",
+    "knowledge/quest-dependencies.json",
+    "relationships/index.json",
+    "sources/2009scape/drop_tables.json"
+  ],
+  "release": "PASS31.47",
+  "buildId": "pass31.47-20261108-1",
+  "generatedFrom": "PASS31.27 architecture/data-integrity polish",
+  "displayViews": {
+    "monsters": {
+      "identityCount": 754,
+      "gameVariantCount": 3098,
+      "source": "monsters/index.json",
+      "index": "monsters/display-index.json",
+      "grouping": "normalized case-insensitive name"
+    }
+  },
+  "dataFoundation": "2009Scape primary; OSRS Wiki secondary fallback",
+  "monsterResolution": {
+    "primary": "2009Scape",
+    "secondary": "OSRS Wiki",
+    "wikiFallbackPolicy": "fill missing fields only when all available linked Wiki records agree",
+    "conflictingWikiValues": "left unresolved"
+  }
+}

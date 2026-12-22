@@ -1,0 +1,3 @@
+/* Item detail: layout-only rules. */
+.container{max-width:1000px}.back{display:inline-block;margin-bottom:16px}.row{gap:20px}.source-entry{padding:10px 0}.source-title{font-weight:700}.subtitle{font-size:13px;margin-bottom:14px}
+.recipe-ready{color:var(--osrs-green-bright);font-weight:600}.recipe-missing{color:var(--osrs-red)}

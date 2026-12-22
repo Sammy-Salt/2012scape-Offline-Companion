@@ -1,0 +1,12 @@
+{
+  "product": "Gielinor Wayfinder",
+  "release": "PASS31.47",
+  "buildId": "pass31.47-20261108-1",
+  "cacheNamespace": "gielinor-wayfinder-pass31.47-20261108-1",
+  "canonicalEntrypoint": "js/local-loader.js",
+  "loaderVersion": "42",
+  "bootstrap": "js/bootstrap.js",
+  "generatedFrom": "PASS31.29 + Gielinor Wayfinder product identity",
+  "mapBoundary": "site/data/map/**, site/map.html, site/js/pages/map.js, site/css/pages/map.css",
+  "dataFoundation": "2009Scape-primary-osrs-wiki-secondary"
+}

@@ -1,0 +1,11 @@
+{
+  "formatVersion": 1,
+  "provider": "2009Scape",
+  "path": "Server/data/configs/drop_tables.json",
+  "url": "https://gitlab.com/2009scape/2009scape/-/blob/master/Server/data/configs/drop_tables.json",
+  "revision": null,
+  "contentSha256": "09e5891ece49b962e9b7f8f843ef37046b8ee8b7d90a7d0a0b74a7a3c69f8a6e",
+  "tableCount": 444,
+  "relationshipCount": 52557,
+  "note": "Exact source payload pinned by SHA-256; upstream revision metadata was not embedded in the supplied JSON."
+}
