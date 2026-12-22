@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Quest — Gielinor Wayfinder</title><script src="js/theme-init.js"></script>
+  <link rel="stylesheet" href="site.css"><link rel="stylesheet" href="css/pages/quest.css"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon.svg" type="image/svg+xml"><meta name="apple-mobile-web-app-capable" content="yes"></head><body>
+<nav id="site-nav" aria-label="Primary navigation">
+<a class="site-brand" href="index.html">Wayfinder</a>
+<a href="character.html">Character</a><a href="quests.html">Quests</a>
+<a href="progress.html">Progress</a>
+<a href="goals.html">Goals</a>
+<a href="map.html">Map</a><a href="crafting.html">Crafting</a>
+<details class="nav-menu"><summary>Encyclopedia</summary><div class="nav-menu-panel"><a href="monsters.html">Monsters</a><a href="bosses.html">Bosses</a><a href="items.html">Items</a><a href="npcs.html">NPCs</a><a href="reference.html">Reference</a></div></details>
+<details class="nav-menu"><summary>Calculators</summary><div class="nav-menu-panel"><a href="calculators.html">Calculators</a><a href="combat-stats.html">Combat</a><a href="skill-stats.html">Skill</a><a href="drop-stats.html">Drop Stats</a></div></details>
+</nav><div id="app-tools-host" aria-label="Application tools"><div id="app-tools" class="app-tools" aria-label="Search and application tools">
+<div class="app-search-row"><input id="globalSearch" type="search" autocomplete="off" placeholder="Items, monsters, NPCs, quests..." aria-label="Search the encyclopedia"><button type="button" class="global-search-submit">Search</button></div>
+<div id="globalSearchResults" class="global-search-results" role="listbox" aria-label="Search results"></div>
+<div class="app-tool-actions"><a href="index.html">⌂ Home</a><button type="button" id="installApp" hidden>Install app</button><button type="button" data-action="export-player">Export player</button><label class="button-like">Import player<input type="file" accept="application/json,.json" hidden></label><span id="offlineStatus" class="offline-status">Checking offline support…</span></div>
+</div></div>
+<main id="app" class="osrs-content"><div class="card">Loading quest…</div></main><script src="js/local-loader.js?v=42"></script></body></html>

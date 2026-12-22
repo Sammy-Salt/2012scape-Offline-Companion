@@ -1,0 +1,5252 @@
+{
+ "formatVersion": 1,
+ "source": "2009Scape",
+ "sourceCommit": "4082f9d",
+ "counts": {
+  "tasks": 93,
+  "masters": 6,
+  "rewards": 10,
+  "total": 109
+ },
+ "rules": {
+  "pointsStartAfterTasks": 4,
+  "turaelAwardsPoints": false,
+  "pointCap": 64000,
+  "streakBonusEvery": [
+   10,
+   50
+  ],
+  "experiencePerKill": "the NPC's maximum life points",
+  "dragonSlayerGlovesMultiplier": 1.15,
+  "assignment": "a master offers only tasks whose minimum combat level and Slayer level you meet, that are not blocked, and whose quest is complete; one is picked by weight",
+  "maxBlockedTasks": 4,
+  "saveNote": "the server save stores the current task as its enum ordinal (see task ordinal)",
+  "provenance": [
+   {
+    "source": "2009Scape",
+    "file": "Server/src/main/content/global/skill/slayer/SlayerManager.kt",
+    "commit": "4082f9d"
+   },
+   {
+    "source": "2009Scape",
+    "file": "Server/src/main/content/global/skill/slayer/SlayerUtils.kt",
+    "commit": "4082f9d"
+   }
+  ]
+ },
+ "rewards": [
+  {
+   "name": "Learn: Broad arrows",
+   "kind": "unlock",
+   "cost": 300,
+   "provenance": {
+    "source": "2009Scape",
+    "file": "Server/src/main/content/global/skill/slayer/SlayerRewardPlugin.java",
+    "commit": "4082f9d"
+   }
+  },
+  {
+   "name": "Learn: Slayer ring",
+   "kind": "unlock",
+   "cost": 300,
+   "provenance": {
+    "source": "2009Scape",
+    "file": "Server/src/main/content/global/skill/slayer/SlayerRewardPlugin.java",
+    "commit": "4082f9d"
+   }
+  },
+  {
+   "name": "Learn: Slayer helm",
+   "kind": "unlock",
+   "cost": 400,
+   "provenance": {
+    "source": "2009Scape",
+    "file": "Server/src/main/content/global/skill/slayer/SlayerRewardPlugin.java",
+    "commit": "4082f9d"
+   }
+  },
+  {
+   "name": "10,000 Slayer experience",
+   "kind": "buy",
+   "cost": 400,
+   "xp": 10000,
+   "provenance": {
+    "source": "2009Scape",
+    "file": "Server/src/main/content/global/skill/slayer/SlayerRewardPlugin.java",
+    "commit": "4082f9d"
+   }
+  },
+  {
+   "name": "Ring of slaying",
+   "kind": "buy",
+   "cost": 75,
+   "items": [
+    {
+     "itemId": 13281,
+     "quantity": 1
+    }
+   ],
+   "provenance": {
+    "source": "2009Scape",
+    "file": "Server/src/main/content/global/skill/slayer/SlayerRewardPlugin.java",
+    "commit": "4082f9d"
+   }
+  },
+  {
+   "name": "Mind and death runes",
+   "kind": "buy",
+   "cost": 35,
+   "items": [
+    {
+     "itemId": 558,
+     "quantity": 1000
+    },
+    {
+     "itemId": 560,
+     "quantity": 250
+    }
+   ],
+   "provenance": {
+    "source": "2009Scape",
+    "file": "Server/src/main/content/global/skill/slayer/SlayerRewardPlugin.java",
+    "commit": "4082f9d"
+   }
+  },
+  {
+   "name": "Broad-tipped bolts",
+   "kind": "buy",
+   "cost": 35,
+   "items": [
+    {
+     "itemId": 13280,
+     "quantity": 250
+    }
+   ],
+   "provenance": {
+    "source": "2009Scape",
+    "file": "Server/src/main/content/global/skill/slayer/SlayerRewardPlugin.java",
+    "commit": "4082f9d"
+   }
+  },
+  {
+   "name": "Broad arrows",
+   "kind": "buy",
+   "cost": 35,
+   "items": [
+    {
+     "itemId": 4172,
+     "quantity": 250
+    }
+   ],
+   "provenance": {
+    "source": "2009Scape",
+    "file": "Server/src/main/content/global/skill/slayer/SlayerRewardPlugin.java",
+    "commit": "4082f9d"
+   }
+  },
+  {
+   "name": "Cancel current task",
+   "kind": "service",
+   "cost": 30,
+   "provenance": {
+    "source": "2009Scape",
+    "file": "Server/src/main/content/global/skill/slayer/SlayerRewardPlugin.java",
+    "commit": "4082f9d"
+   }
+  },
+  {
+   "name": "Block current task",
+   "kind": "service",
+   "cost": 100,
+   "note": "needs 50/100/150/200 quest points for the 1st/2nd/3rd/4th blocked task; at most 4",
+   "provenance": {
+    "source": "2009Scape",
+    "file": "Server/src/main/content/global/skill/slayer/SlayerRewardPlugin.java",
+    "commit": "4082f9d"
+   }
+  }
+ ],
+ "masters": [
+  {
+   "id": "2009scape-slayer-master-turael",
+   "skill": "Slayer",
+   "kind": "master",
+   "key": "TURAEL",
+   "name": "Turael",
+   "npcId": 8273,
+   "minCombatLevel": 3,
+   "level": 0,
+   "defaultAmountRange": [
+    15,
+    50
+   ],
+   "completionPoints": {
+    "every": 0,
+    "tenth": 0,
+    "fiftieth": 0
+   },
+   "totalWeight": 165,
+   "tasks": [
+    {
+     "taskId": "2009scape-slayer-task-banshee",
+     "weight": 8,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-bats",
+     "weight": 7,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-bears",
+     "weight": 7,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-birds",
+     "weight": 6,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-cave-bug",
+     "weight": 8,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-cave-crawlers",
+     "weight": 8,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-cave-slimes",
+     "weight": 8,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-cows",
+     "weight": 8,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-crawling-hand",
+     "weight": 8,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-desert-lizards",
+     "weight": 8,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-dog",
+     "weight": 7,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-dwarf",
+     "weight": 7,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-ghosts",
+     "weight": 7,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-goblins",
+     "weight": 7,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-ice-fiends",
+     "weight": 8,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-kalphites",
+     "weight": 6,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-minotaurs",
+     "weight": 7,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-monkeys",
+     "weight": 6,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-scorpions",
+     "weight": 7,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-skeletons",
+     "weight": 7,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-spiders",
+     "weight": 6,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-wolves",
+     "weight": 7,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-zombies",
+     "weight": 7,
+     "amountRange": null
+    }
+   ],
+   "provenance": {
+    "source": "2009Scape",
+    "file": "Server/src/main/content/global/skill/slayer/Master.java",
+    "commit": "4082f9d",
+    "enum": "TURAEL"
+   }
+  },
+  {
+   "id": "2009scape-slayer-master-mazchna",
+   "skill": "Slayer",
+   "kind": "master",
+   "key": "MAZCHNA",
+   "name": "Mazchna",
+   "npcId": 8274,
+   "minCombatLevel": 20,
+   "level": 0,
+   "defaultAmountRange": [
+    40,
+    70
+   ],
+   "completionPoints": {
+    "every": 2,
+    "tenth": 5,
+    "fiftieth": 15
+   },
+   "totalWeight": 197,
+   "tasks": [
+    {
+     "taskId": "2009scape-slayer-task-banshee",
+     "weight": 8,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-bats",
+     "weight": 7,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-bears",
+     "weight": 6,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-catablepons",
+     "weight": 8,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-cave-bug",
+     "weight": 8,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-cave-crawlers",
+     "weight": 8,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-cave-slimes",
+     "weight": 8,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-cockatrices",
+     "weight": 8,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-crawling-hand",
+     "weight": 8,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-desert-lizards",
+     "weight": 8,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-dog",
+     "weight": 7,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-earth-warriors",
+     "weight": 6,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-flesh-crawlers",
+     "weight": 7,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-ghosts",
+     "weight": 7,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-ghouls",
+     "weight": 7,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-hill-giants",
+     "weight": 7,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-hobgoblins",
+     "weight": 7,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-ice-warrior",
+     "weight": 7,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-kalphites",
+     "weight": 6,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-mogres",
+     "weight": 8,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-pyrefiends",
+     "weight": 8,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-rock-slugs",
+     "weight": 8,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-shade",
+     "weight": 8,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-skeletons",
+     "weight": 7,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-vampires",
+     "weight": 6,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-wolves",
+     "weight": 7,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-zombies",
+     "weight": 7,
+     "amountRange": null
+    }
+   ],
+   "provenance": {
+    "source": "2009Scape",
+    "file": "Server/src/main/content/global/skill/slayer/Master.java",
+    "commit": "4082f9d",
+    "enum": "MAZCHNA"
+   }
+  },
+  {
+   "id": "2009scape-slayer-master-vannaka",
+   "skill": "Slayer",
+   "kind": "master",
+   "key": "VANNAKA",
+   "name": "Vannaka",
+   "npcId": 1597,
+   "minCombatLevel": 40,
+   "level": 0,
+   "defaultAmountRange": [
+    60,
+    120
+   ],
+   "completionPoints": {
+    "every": 4,
+    "tenth": 20,
+    "fiftieth": 60
+   },
+   "totalWeight": 315,
+   "tasks": [
+    {
+     "taskId": "2009scape-slayer-task-aberrant-spectres",
+     "weight": 8,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-ankou",
+     "weight": 7,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-banshee",
+     "weight": 6,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-basilisks",
+     "weight": 8,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-blue-dragons",
+     "weight": 7,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-bloodvelds",
+     "weight": 8,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-brine-rats",
+     "weight": 7,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-cave-bug",
+     "weight": 7,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-cave-crawlers",
+     "weight": 7,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-cave-slimes",
+     "weight": 7,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-cockatrices",
+     "weight": 8,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-crawling-hand",
+     "weight": 6,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-crocodiles",
+     "weight": 6,
+     "amountRange": [
+      30,
+      60
+     ]
+    },
+    {
+     "taskId": "2009scape-slayer-task-dagannoths",
+     "weight": 7,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-desert-lizards",
+     "weight": 7,
+     "amountRange": [
+      30,
+      60
+     ]
+    },
+    {
+     "taskId": "2009scape-slayer-task-dust-devils",
+     "weight": 8,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-earth-warriors",
+     "weight": 6,
+     "amountRange": [
+      30,
+      60
+     ]
+    },
+    {
+     "taskId": "2009scape-slayer-task-elves",
+     "weight": 7,
+     "amountRange": [
+      30,
+      60
+     ]
+    },
+    {
+     "taskId": "2009scape-slayer-task-fire-giants",
+     "weight": 7,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-ghouls",
+     "weight": 7,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-green-dragons",
+     "weight": 6,
+     "amountRange": [
+      30,
+      60
+     ]
+    },
+    {
+     "taskId": "2009scape-slayer-task-harpie-bug-swarms",
+     "weight": 8,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-hellhounds",
+     "weight": 7,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-hill-giants",
+     "weight": 7,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-ice-giants",
+     "weight": 7,
+     "amountRange": [
+      30,
+      60
+     ]
+    },
+    {
+     "taskId": "2009scape-slayer-task-ice-warrior",
+     "weight": 7,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-infernal-mages",
+     "weight": 8,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-jellies",
+     "weight": 8,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-jungle-horrors",
+     "weight": 8,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-kalphites",
+     "weight": 7,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-killerwatts",
+     "weight": 6,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-kurasks",
+     "weight": 7,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-lesser-demons",
+     "weight": 7,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-mogres",
+     "weight": 7,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-moss-giants",
+     "weight": 7,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-ogres",
+     "weight": 7,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-otherwordly-being",
+     "weight": 8,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-pyrefiends",
+     "weight": 8,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-rock-slugs",
+     "weight": 7,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-shade",
+     "weight": 8,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-trolls",
+     "weight": 7,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-turoths",
+     "weight": 8,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-vampires",
+     "weight": 7,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-werewolves",
+     "weight": 7,
+     "amountRange": null
+    }
+   ],
+   "provenance": {
+    "source": "2009Scape",
+    "file": "Server/src/main/content/global/skill/slayer/Master.java",
+    "commit": "4082f9d",
+    "enum": "VANNAKA"
+   }
+  },
+  {
+   "id": "2009scape-slayer-master-chaeldar",
+   "skill": "Slayer",
+   "kind": "master",
+   "key": "CHAELDAR",
+   "name": "Chaeldar",
+   "npcId": 1598,
+   "minCombatLevel": 70,
+   "level": 0,
+   "defaultAmountRange": [
+    110,
+    170
+   ],
+   "completionPoints": {
+    "every": 10,
+    "tenth": 50,
+    "fiftieth": 150
+   },
+   "totalWeight": 321,
+   "tasks": [
+    {
+     "taskId": "2009scape-slayer-task-aberrant-spectres",
+     "weight": 8,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-abyssal-demons",
+     "weight": 12,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-banshee",
+     "weight": 5,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-basilisks",
+     "weight": 7,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-blue-dragons",
+     "weight": 8,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-bloodvelds",
+     "weight": 8,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-brine-rats",
+     "weight": 7,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-bronze-dragons",
+     "weight": 11,
+     "amountRange": [
+      30,
+      60
+     ]
+    },
+    {
+     "taskId": "2009scape-slayer-task-cave-bug",
+     "weight": 5,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-cave-crawlers",
+     "weight": 5,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-cave-horrors",
+     "weight": 10,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-cave-slimes",
+     "weight": 6,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-cockatrices",
+     "weight": 6,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-crawling-hand",
+     "weight": 5,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-crocodiles",
+     "weight": 5,
+     "amountRange": [
+      30,
+      60
+     ]
+    },
+    {
+     "taskId": "2009scape-slayer-task-dagannoths",
+     "weight": 11,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-desert-lizards",
+     "weight": 5,
+     "amountRange": [
+      30,
+      60
+     ]
+    },
+    {
+     "taskId": "2009scape-slayer-task-dust-devils",
+     "weight": 9,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-elves",
+     "weight": 8,
+     "amountRange": [
+      60,
+      90
+     ]
+    },
+    {
+     "taskId": "2009scape-slayer-task-fire-giants",
+     "weight": 12,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-gargoyles",
+     "weight": 11,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-greater-demons",
+     "weight": 9,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-harpie-bug-swarms",
+     "weight": 6,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-hellhounds",
+     "weight": 9,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-iron-dragons",
+     "weight": 12,
+     "amountRange": [
+      30,
+      60
+     ]
+    },
+    {
+     "taskId": "2009scape-slayer-task-infernal-mages",
+     "weight": 7,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-jellies",
+     "weight": 10,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-jungle-horrors",
+     "weight": 10,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-kalphites",
+     "weight": 11,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-kurasks",
+     "weight": 12,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-lesser-demons",
+     "weight": 9,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-mogres",
+     "weight": 6,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-nechryaels",
+     "weight": 12,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-pyrefiends",
+     "weight": 6,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-rock-slugs",
+     "weight": 5,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-spirtual-warriors",
+     "weight": 4,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-spirtual-rangers",
+     "weight": 4,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-spirtual-mages",
+     "weight": 4,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-trolls",
+     "weight": 11,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-turoths",
+     "weight": 10,
+     "amountRange": null
+    }
+   ],
+   "provenance": {
+    "source": "2009Scape",
+    "file": "Server/src/main/content/global/skill/slayer/Master.java",
+    "commit": "4082f9d",
+    "enum": "CHAELDAR"
+   }
+  },
+  {
+   "id": "2009scape-slayer-master-sumona",
+   "skill": "Slayer",
+   "kind": "master",
+   "key": "SUMONA",
+   "name": "Sumona",
+   "npcId": 7780,
+   "minCombatLevel": 85,
+   "level": 35,
+   "defaultAmountRange": [
+    120,
+    185
+   ],
+   "completionPoints": {
+    "every": 12,
+    "tenth": 60,
+    "fiftieth": 180
+   },
+   "totalWeight": 287,
+   "tasks": [
+    {
+     "taskId": "2009scape-slayer-task-aberrant-spectres",
+     "weight": 15,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-abyssal-demons",
+     "weight": 10,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-banshee",
+     "weight": 15,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-basilisks",
+     "weight": 15,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-black-demons",
+     "weight": 10,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-blue-dragons",
+     "weight": 5,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-bloodvelds",
+     "weight": 10,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-cave-crawlers",
+     "weight": 15,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-cave-horrors",
+     "weight": 15,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-dagannoths",
+     "weight": 10,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-dust-devils",
+     "weight": 15,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-elves",
+     "weight": 10,
+     "amountRange": [
+      60,
+      90
+     ]
+    },
+    {
+     "taskId": "2009scape-slayer-task-fire-giants",
+     "weight": 10,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-gargoyles",
+     "weight": 10,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-greater-demons",
+     "weight": 10,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-hellhounds",
+     "weight": 10,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-iron-dragons",
+     "weight": 7,
+     "amountRange": [
+      30,
+      60
+     ]
+    },
+    {
+     "taskId": "2009scape-slayer-task-kalphites",
+     "weight": 10,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-kurasks",
+     "weight": 15,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-nechryaels",
+     "weight": 10,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-red-dragons",
+     "weight": 5,
+     "amountRange": [
+      30,
+      60
+     ]
+    },
+    {
+     "taskId": "2009scape-slayer-task-spirtual-mages",
+     "weight": 10,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-spirtual-warriors",
+     "weight": 10,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-terror-dogs",
+     "weight": 10,
+     "amountRange": [
+      30,
+      60
+     ]
+    },
+    {
+     "taskId": "2009scape-slayer-task-trolls",
+     "weight": 10,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-turoths",
+     "weight": 15,
+     "amountRange": null
+    }
+   ],
+   "provenance": {
+    "source": "2009Scape",
+    "file": "Server/src/main/content/global/skill/slayer/Master.java",
+    "commit": "4082f9d",
+    "enum": "SUMONA"
+   }
+  },
+  {
+   "id": "2009scape-slayer-master-duradel",
+   "skill": "Slayer",
+   "kind": "master",
+   "key": "DURADEL",
+   "name": "Duradel",
+   "npcId": 8275,
+   "minCombatLevel": 100,
+   "level": 50,
+   "defaultAmountRange": [
+    130,
+    200
+   ],
+   "completionPoints": {
+    "every": 15,
+    "tenth": 75,
+    "fiftieth": 225
+   },
+   "totalWeight": 170,
+   "tasks": [
+    {
+     "taskId": "2009scape-slayer-task-aberrant-spectres",
+     "weight": 7,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-abyssal-demons",
+     "weight": 12,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-black-demons",
+     "weight": 8,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-black-dragons",
+     "weight": 9,
+     "amountRange": [
+      40,
+      80
+     ]
+    },
+    {
+     "taskId": "2009scape-slayer-task-bloodvelds",
+     "weight": 8,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-dagannoths",
+     "weight": 9,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-dark-beasts",
+     "weight": 11,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-dust-devils",
+     "weight": 5,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-fire-giants",
+     "weight": 7,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-gargoyles",
+     "weight": 8,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-goraks",
+     "weight": 9,
+     "amountRange": [
+      40,
+      80
+     ]
+    },
+    {
+     "taskId": "2009scape-slayer-task-greater-demons",
+     "weight": 9,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-hellhounds",
+     "weight": 10,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-iron-dragons",
+     "weight": 5,
+     "amountRange": [
+      40,
+      80
+     ]
+    },
+    {
+     "taskId": "2009scape-slayer-task-kalphites",
+     "weight": 9,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-mithril-dragons",
+     "weight": 9,
+     "amountRange": [
+      4,
+      8
+     ]
+    },
+    {
+     "taskId": "2009scape-slayer-task-nechryaels",
+     "weight": 9,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-skeletal-wyvern",
+     "weight": 7,
+     "amountRange": [
+      40,
+      80
+     ]
+    },
+    {
+     "taskId": "2009scape-slayer-task-spirtual-mages",
+     "weight": 2,
+     "amountRange": null
+    },
+    {
+     "taskId": "2009scape-slayer-task-steel-dragons",
+     "weight": 7,
+     "amountRange": [
+      40,
+      80
+     ]
+    },
+    {
+     "taskId": "2009scape-slayer-task-suqahs",
+     "weight": 8,
+     "amountRange": [
+      40,
+      80
+     ]
+    },
+    {
+     "taskId": "2009scape-slayer-task-waterfiends",
+     "weight": 2,
+     "amountRange": null
+    }
+   ],
+   "provenance": {
+    "source": "2009Scape",
+    "file": "Server/src/main/content/global/skill/slayer/Master.java",
+    "commit": "4082f9d",
+    "enum": "DURADEL"
+   }
+  }
+ ],
+ "tasks": [
+  {
+   "id": "2009scape-slayer-task-aberrant-spectres",
+   "skill": "Slayer",
+   "kind": "task",
+   "ordinal": 0,
+   "key": "ABERRANT_SPECTRES",
+   "name": "Aberrant spectres",
+   "minCombatLevel": 65,
+   "level": 60,
+   "undead": true,
+   "dragon": false,
+   "quest": null,
+   "npcIds": [
+    1604,
+    1605,
+    1606,
+    1607,
+    7801,
+    7802,
+    7803,
+    7804
+   ],
+   "xpPerKill": {
+    "min": 90,
+    "max": 90
+   },
+   "tip": "Aberrant Spectres are fetid, vile ghosts. The very smell of them will paralyse and harm you. A nose peg will help ignore their stink.",
+   "provenance": {
+    "source": "2009Scape",
+    "file": "Server/src/main/content/global/skill/slayer/Tasks.java",
+    "commit": "4082f9d",
+    "enum": "ABERRANT_SPECTRES"
+   },
+   "assignedBy": [
+    "Vannaka",
+    "Chaeldar",
+    "Sumona",
+    "Duradel"
+   ]
+  },
+  {
+   "id": "2009scape-slayer-task-abyssal-demons",
+   "skill": "Slayer",
+   "kind": "task",
+   "ordinal": 1,
+   "key": "ABYSSAL_DEMONS",
+   "name": "Abyssal demons",
+   "minCombatLevel": 85,
+   "level": 85,
+   "undead": false,
+   "dragon": false,
+   "quest": null,
+   "npcIds": [
+    1615
+   ],
+   "xpPerKill": {
+    "min": 150,
+    "max": 150
+   },
+   "tip": "Abyssal Demons are nasty creatures to fight. They aren't really part of this realm, and are able to move very quickly to trap their prey.",
+   "provenance": {
+    "source": "2009Scape",
+    "file": "Server/src/main/content/global/skill/slayer/Tasks.java",
+    "commit": "4082f9d",
+    "enum": "ABYSSAL_DEMONS"
+   },
+   "assignedBy": [
+    "Chaeldar",
+    "Sumona",
+    "Duradel"
+   ]
+  },
+  {
+   "id": "2009scape-slayer-task-ankou",
+   "skill": "Slayer",
+   "kind": "task",
+   "ordinal": 2,
+   "key": "ANKOU",
+   "name": "Ankou",
+   "minCombatLevel": 40,
+   "level": 1,
+   "undead": true,
+   "dragon": false,
+   "quest": null,
+   "npcIds": [
+    4381,
+    4382,
+    4383
+   ],
+   "xpPerKill": {
+    "min": 60,
+    "max": 66
+   },
+   "tip": "Ankou are undead skeletal ghosts. They'll fight you up close but make sure to take advantage out of their limited defence.",
+   "provenance": {
+    "source": "2009Scape",
+    "file": "Server/src/main/content/global/skill/slayer/Tasks.java",
+    "commit": "4082f9d",
+    "enum": "ANKOU"
+   },
+   "assignedBy": [
+    "Vannaka"
+   ]
+  },
+  {
+   "id": "2009scape-slayer-task-banshee",
+   "skill": "Slayer",
+   "kind": "task",
+   "ordinal": 3,
+   "key": "BANSHEE",
+   "name": "Banshee",
+   "minCombatLevel": 20,
+   "level": 15,
+   "undead": true,
+   "dragon": false,
+   "quest": null,
+   "npcIds": [
+    1612
+   ],
+   "xpPerKill": {
+    "min": 22,
+    "max": 22
+   },
+   "tip": "Banshees use a piercing scream to shock their enemies. You'll need some earmuffs to protect yourself from them.",
+   "provenance": {
+    "source": "2009Scape",
+    "file": "Server/src/main/content/global/skill/slayer/Tasks.java",
+    "commit": "4082f9d",
+    "enum": "BANSHEE"
+   },
+   "assignedBy": [
+    "Turael",
+    "Mazchna",
+    "Vannaka",
+    "Chaeldar",
+    "Sumona"
+   ]
+  },
+  {
+   "id": "2009scape-slayer-task-basilisks",
+   "skill": "Slayer",
+   "kind": "task",
+   "ordinal": 4,
+   "key": "BASILISKS",
+   "name": "Basilisks",
+   "minCombatLevel": 40,
+   "level": 40,
+   "undead": false,
+   "dragon": false,
+   "quest": null,
+   "npcIds": [
+    1616,
+    1617
+   ],
+   "xpPerKill": {
+    "min": 75,
+    "max": 75
+   },
+   "tip": "Basilisks, like Cockatrice, have a gaze which will paralyse and harm their prey. You'll need a Mirror Shield to protect you.",
+   "provenance": {
+    "source": "2009Scape",
+    "file": "Server/src/main/content/global/skill/slayer/Tasks.java",
+    "commit": "4082f9d",
+    "enum": "BASILISKS"
+   },
+   "assignedBy": [
+    "Vannaka",
+    "Chaeldar",
+    "Sumona"
+   ]
+  },
+  {
+   "id": "2009scape-slayer-task-bats",
+   "skill": "Slayer",
+   "kind": "task",
+   "ordinal": 5,
+   "key": "BATS",
+   "name": "Bats",
+   "minCombatLevel": 5,
+   "level": 1,
+   "undead": false,
+   "dragon": false,
+   "quest": null,
+   "npcIds": [
+    412,
+    78,
+    3711
+   ],
+   "xpPerKill": {
+    "min": 8,
+    "max": 32
+   },
+   "tip": "Bats are rarely found on the ground, so you'll have to fight them while they're airborne, which won't be easy for melee.",
+   "provenance": {
+    "source": "2009Scape",
+    "file": "Server/src/main/content/global/skill/slayer/Tasks.java",
+    "commit": "4082f9d",
+    "enum": "BATS"
+   },
+   "assignedBy": [
+    "Turael",
+    "Mazchna"
+   ]
+  },
+  {
+   "id": "2009scape-slayer-task-bears",
+   "skill": "Slayer",
+   "kind": "task",
+   "ordinal": 6,
+   "key": "BEARS",
+   "name": "Bears",
+   "minCombatLevel": 13,
+   "level": 1,
+   "undead": false,
+   "dragon": false,
+   "quest": null,
+   "npcIds": [
+    106,
+    105,
+    1195,
+    3645,
+    3664,
+    1326,
+    1327
+   ],
+   "xpPerKill": {
+    "min": 10,
+    "max": 35
+   },
+   "tip": "Bears are tough creatures and fierce fighters, watch out for their powerful claws.",
+   "provenance": {
+    "source": "2009Scape",
+    "file": "Server/src/main/content/global/skill/slayer/Tasks.java",
+    "commit": "4082f9d",
+    "enum": "BEARS"
+   },
+   "assignedBy": [
+    "Turael",
+    "Mazchna"
+   ]
+  },
+  {
+   "id": "2009scape-slayer-task-birds",
+   "skill": "Slayer",
+   "kind": "task",
+   "ordinal": 7,
+   "key": "BIRDS",
+   "name": "Birds",
+   "minCombatLevel": 1,
+   "level": 1,
+   "undead": false,
+   "dragon": false,
+   "quest": null,
+   "npcIds": [
+    1475,
+    5120,
+    5121,
+    5122,
+    5123,
+    5133,
+    1476,
+    41,
+    951,
+    1017,
+    1401,
+    1402,
+    2313,
+    2314,
+    2315,
+    1016,
+    1550,
+    147,
+    1180,
+    1754,
+    1755,
+    1756,
+    2252,
+    4570,
+    4571,
+    1911,
+    6114,
+    46,
+    2693,
+    6113,
+    6112,
+    146,
+    149,
+    150,
+    450,
+    451,
+    1179,
+    1322,
+    1323,
+    1324,
+    1325,
+    1400,
+    2726,
+    2727,
+    3197,
+    138,
+    48,
+    4373,
+    4374,
+    4535,
+    139,
+    1751,
+    148,
+    1181,
+    6382,
+    2459,
+    2460,
+    2461,
+    2462,
+    2707,
+    2708,
+    6115,
+    6116,
+    3296,
+    6378,
+    1996,
+    3675,
+    3676,
+    6792,
+    6946,
+    7320,
+    7322,
+    7324,
+    7326,
+    7328,
+    1692,
+    6322,
+    3476,
+    1018,
+    1403
+   ],
+   "xpPerKill": {
+    "min": 1,
+    "max": 154
+   },
+   "tip": "Birds aren't the most intelligent of creatures, but watch out for their sharp stabbing beaks.",
+   "provenance": {
+    "source": "2009Scape",
+    "file": "Server/src/main/content/global/skill/slayer/Tasks.java",
+    "commit": "4082f9d",
+    "enum": "BIRDS"
+   },
+   "assignedBy": [
+    "Turael"
+   ]
+  },
+  {
+   "id": "2009scape-slayer-task-black-demons",
+   "skill": "Slayer",
+   "kind": "task",
+   "ordinal": 8,
+   "key": "BLACK_DEMONS",
+   "name": "Black demons",
+   "minCombatLevel": 80,
+   "level": 1,
+   "undead": false,
+   "dragon": false,
+   "quest": null,
+   "npcIds": [
+    84,
+    677,
+    4702,
+    4703,
+    4704,
+    4705,
+    6208
+   ],
+   "xpPerKill": {
+    "min": 157,
+    "max": 161
+   },
+   "tip": "Black Demons are magic creatures that are weak to magic attacks. They're a very strong demon and very dangerous.",
+   "provenance": {
+    "source": "2009Scape",
+    "file": "Server/src/main/content/global/skill/slayer/Tasks.java",
+    "commit": "4082f9d",
+    "enum": "BLACK_DEMONS"
+   },
+   "assignedBy": [
+    "Sumona",
+    "Duradel"
+   ]
+  },
+  {
+   "id": "2009scape-slayer-task-black-dragons",
+   "skill": "Slayer",
+   "kind": "task",
+   "ordinal": 9,
+   "key": "BLACK_DRAGONS",
+   "name": "Black dragons",
+   "minCombatLevel": 80,
+   "level": 1,
+   "undead": false,
+   "dragon": true,
+   "quest": null,
+   "npcIds": [
+    54,
+    4673,
+    4674,
+    4675,
+    4676,
+    3376,
+    50
+   ],
+   "xpPerKill": {
+    "min": 50,
+    "max": 240
+   },
+   "tip": "Black dragons are the strongest dragons; watch out for their fiery breath.",
+   "provenance": {
+    "source": "2009Scape",
+    "file": "Server/src/main/content/global/skill/slayer/Tasks.java",
+    "commit": "4082f9d",
+    "enum": "BLACK_DRAGONS"
+   },
+   "assignedBy": [
+    "Duradel"
+   ]
+  },
+  {
+   "id": "2009scape-slayer-task-bloodvelds",
+   "skill": "Slayer",
+   "kind": "task",
+   "ordinal": 10,
+   "key": "BLOODVELDS",
+   "name": "Bloodvelds",
+   "minCombatLevel": 50,
+   "level": 50,
+   "undead": false,
+   "dragon": false,
+   "quest": null,
+   "npcIds": [
+    1618,
+    1619,
+    6215,
+    7643,
+    7642
+   ],
+   "xpPerKill": {
+    "min": 112,
+    "max": 120
+   },
+   "tip": "Bloodvelds are strange demonic creatures, they use their long rasping tongue to feed on just about anything they can find.",
+   "provenance": {
+    "source": "2009Scape",
+    "file": "Server/src/main/content/global/skill/slayer/Tasks.java",
+    "commit": "4082f9d",
+    "enum": "BLOODVELDS"
+   },
+   "assignedBy": [
+    "Vannaka",
+    "Chaeldar",
+    "Sumona",
+    "Duradel"
+   ]
+  },
+  {
+   "id": "2009scape-slayer-task-blue-dragons",
+   "skill": "Slayer",
+   "kind": "task",
+   "ordinal": 11,
+   "key": "BLUE_DRAGONS",
+   "name": "Blue dragons",
+   "minCombatLevel": 65,
+   "level": 1,
+   "undead": false,
+   "dragon": true,
+   "quest": null,
+   "npcIds": [
+    55,
+    4681,
+    4682,
+    4683,
+    4684,
+    5178,
+    52,
+    4665,
+    4666
+   ],
+   "xpPerKill": {
+    "min": 50,
+    "max": 105
+   },
+   "tip": "Blue dragons aren't as strong as other dragons but they're still very powerful, watch out for their fiery breath.",
+   "provenance": {
+    "source": "2009Scape",
+    "file": "Server/src/main/content/global/skill/slayer/Tasks.java",
+    "commit": "4082f9d",
+    "enum": "BLUE_DRAGONS"
+   },
+   "assignedBy": [
+    "Vannaka",
+    "Chaeldar",
+    "Sumona"
+   ]
+  },
+  {
+   "id": "2009scape-slayer-task-brine-rats",
+   "skill": "Slayer",
+   "kind": "task",
+   "ordinal": 12,
+   "key": "BRINE_RATS",
+   "name": "Brine rats",
+   "minCombatLevel": 45,
+   "level": 47,
+   "undead": false,
+   "dragon": false,
+   "quest": "Olaf's Quest",
+   "npcIds": [
+    3707
+   ],
+   "xpPerKill": {
+    "min": 50,
+    "max": 50
+   },
+   "tip": "Brine rats can be found in caves that are near the sea. They are hairless, bad-tempered and generally unfriendly.",
+   "provenance": {
+    "source": "2009Scape",
+    "file": "Server/src/main/content/global/skill/slayer/Tasks.java",
+    "commit": "4082f9d",
+    "enum": "BRINE_RATS"
+   },
+   "assignedBy": [
+    "Vannaka",
+    "Chaeldar"
+   ]
+  },
+  {
+   "id": "2009scape-slayer-task-bronze-dragons",
+   "skill": "Slayer",
+   "kind": "task",
+   "ordinal": 13,
+   "key": "BRONZE_DRAGONS",
+   "name": "Bronze dragons",
+   "minCombatLevel": 75,
+   "level": 1,
+   "undead": false,
+   "dragon": true,
+   "quest": null,
+   "npcIds": [
+    1590
+   ],
+   "xpPerKill": {
+    "min": 122,
+    "max": 122
+   },
+   "tip": "Bronze Dragons are the weakest of the metallic dragons, their bronze scales are far thicker than normal bronze armour.",
+   "provenance": {
+    "source": "2009Scape",
+    "file": "Server/src/main/content/global/skill/slayer/Tasks.java",
+    "commit": "4082f9d",
+    "enum": "BRONZE_DRAGONS"
+   },
+   "assignedBy": [
+    "Chaeldar"
+   ]
+  },
+  {
+   "id": "2009scape-slayer-task-catablepons",
+   "skill": "Slayer",
+   "kind": "task",
+   "ordinal": 14,
+   "key": "CATABLEPONS",
+   "name": "Catablepons",
+   "minCombatLevel": 35,
+   "level": 1,
+   "undead": false,
+   "dragon": false,
+   "quest": null,
+   "npcIds": [
+    4397,
+    4398,
+    4399
+   ],
+   "xpPerKill": {
+    "min": 50,
+    "max": 70
+   },
+   "tip": "Catablepon are mythical, cow like, magical creatures Beware their weakening glare.",
+   "provenance": {
+    "source": "2009Scape",
+    "file": "Server/src/main/content/global/skill/slayer/Tasks.java",
+    "commit": "4082f9d",
+    "enum": "CATABLEPONS"
+   },
+   "assignedBy": [
+    "Mazchna"
+   ]
+  },
+  {
+   "id": "2009scape-slayer-task-cave-bug",
+   "skill": "Slayer",
+   "kind": "task",
+   "ordinal": 15,
+   "key": "CAVE_BUG",
+   "name": "Cave bug",
+   "minCombatLevel": 1,
+   "level": 7,
+   "undead": false,
+   "dragon": false,
+   "quest": null,
+   "npcIds": [
+    1832,
+    5750
+   ],
+   "xpPerKill": {
+    "min": 5,
+    "max": 93
+   },
+   "tip": "Cave Bugs are like Cave Crawlers, except smaller and easier to squish, though they still have a fondness for plants.",
+   "provenance": {
+    "source": "2009Scape",
+    "file": "Server/src/main/content/global/skill/slayer/Tasks.java",
+    "commit": "4082f9d",
+    "enum": "CAVE_BUG"
+   },
+   "assignedBy": [
+    "Turael",
+    "Mazchna",
+    "Vannaka",
+    "Chaeldar"
+   ]
+  },
+  {
+   "id": "2009scape-slayer-task-cave-crawlers",
+   "skill": "Slayer",
+   "kind": "task",
+   "ordinal": 16,
+   "key": "CAVE_CRAWLERS",
+   "name": "Cave crawlers",
+   "minCombatLevel": 10,
+   "level": 10,
+   "undead": false,
+   "dragon": false,
+   "quest": null,
+   "npcIds": [
+    1600,
+    1601,
+    1602,
+    1603
+   ],
+   "xpPerKill": {
+    "min": 23,
+    "max": 23
+   },
+   "tip": "Cave Crawlers are small and fast, often hiding in ambush. Avoid their barbed tongue or you'll get poisoned.",
+   "provenance": {
+    "source": "2009Scape",
+    "file": "Server/src/main/content/global/skill/slayer/Tasks.java",
+    "commit": "4082f9d",
+    "enum": "CAVE_CRAWLERS"
+   },
+   "assignedBy": [
+    "Turael",
+    "Mazchna",
+    "Vannaka",
+    "Chaeldar",
+    "Sumona"
+   ]
+  },
+  {
+   "id": "2009scape-slayer-task-cave-horrors",
+   "skill": "Slayer",
+   "kind": "task",
+   "ordinal": 17,
+   "key": "CAVE_HORRORS",
+   "name": "Cave horrors",
+   "minCombatLevel": 85,
+   "level": 58,
+   "undead": false,
+   "dragon": false,
+   "quest": "Cabin Fever",
+   "npcIds": [
+    4353,
+    4354,
+    4355,
+    4356,
+    4357
+   ],
+   "xpPerKill": {
+    "min": 55,
+    "max": 55
+   },
+   "tip": "Cave Horrors can be found under Mos Le'Harmless. You will need a Witchwood Icon to fight them effectively.",
+   "provenance": {
+    "source": "2009Scape",
+    "file": "Server/src/main/content/global/skill/slayer/Tasks.java",
+    "commit": "4082f9d",
+    "enum": "CAVE_HORRORS"
+   },
+   "assignedBy": [
+    "Chaeldar",
+    "Sumona"
+   ]
+  },
+  {
+   "id": "2009scape-slayer-task-cave-slimes",
+   "skill": "Slayer",
+   "kind": "task",
+   "ordinal": 18,
+   "key": "CAVE_SLIMES",
+   "name": "Cave slimes",
+   "minCombatLevel": 15,
+   "level": 17,
+   "undead": false,
+   "dragon": false,
+   "quest": null,
+   "npcIds": [
+    1831
+   ],
+   "xpPerKill": {
+    "min": 25,
+    "max": 25
+   },
+   "tip": "Cave Slimes are the lesser cousins of Jellies, though don't be fooled they can still be dangerous as they're often poisonous.",
+   "provenance": {
+    "source": "2009Scape",
+    "file": "Server/src/main/content/global/skill/slayer/Tasks.java",
+    "commit": "4082f9d",
+    "enum": "CAVE_SLIMES"
+   },
+   "assignedBy": [
+    "Turael",
+    "Mazchna",
+    "Vannaka",
+    "Chaeldar"
+   ]
+  },
+  {
+   "id": "2009scape-slayer-task-cockatrices",
+   "skill": "Slayer",
+   "kind": "task",
+   "ordinal": 19,
+   "key": "COCKATRICES",
+   "name": "Cockatrices",
+   "minCombatLevel": 25,
+   "level": 25,
+   "undead": false,
+   "dragon": false,
+   "quest": null,
+   "npcIds": [
+    1620,
+    1621,
+    4227
+   ],
+   "xpPerKill": {
+    "min": 10,
+    "max": 37
+   },
+   "tip": "Cockatrice, like Basilisks, have a gaze which will paralyse and harm their prey. You'll need a Mirror Shield to protect you.",
+   "provenance": {
+    "source": "2009Scape",
+    "file": "Server/src/main/content/global/skill/slayer/Tasks.java",
+    "commit": "4082f9d",
+    "enum": "COCKATRICES"
+   },
+   "assignedBy": [
+    "Mazchna",
+    "Vannaka",
+    "Chaeldar"
+   ]
+  },
+  {
+   "id": "2009scape-slayer-task-cows",
+   "skill": "Slayer",
+   "kind": "task",
+   "ordinal": 20,
+   "key": "COWS",
+   "name": "Cows",
+   "minCombatLevel": 5,
+   "level": 1,
+   "undead": false,
+   "dragon": false,
+   "quest": null,
+   "npcIds": [
+    81,
+    1766,
+    1768,
+    2310,
+    397,
+    955,
+    1767,
+    3309
+   ],
+   "xpPerKill": {
+    "min": 6,
+    "max": 8
+   },
+   "tip": "Cows are bigger than you, so they'll often hit fairly hard but are usually fairly slow to react.",
+   "provenance": {
+    "source": "2009Scape",
+    "file": "Server/src/main/content/global/skill/slayer/Tasks.java",
+    "commit": "4082f9d",
+    "enum": "COWS"
+   },
+   "assignedBy": [
+    "Turael"
+   ]
+  },
+  {
+   "id": "2009scape-slayer-task-crawling-hand",
+   "skill": "Slayer",
+   "kind": "task",
+   "ordinal": 21,
+   "key": "CRAWLING_HAND",
+   "name": "Crawling hand",
+   "minCombatLevel": 1,
+   "level": 5,
+   "undead": true,
+   "dragon": false,
+   "quest": null,
+   "npcIds": [
+    1648,
+    1649,
+    1650,
+    1651,
+    1652,
+    1653,
+    1654,
+    1655,
+    1656,
+    1657,
+    4226,
+    7640,
+    7641
+   ],
+   "xpPerKill": {
+    "min": 5,
+    "max": 90
+   },
+   "tip": "Crawling Hands are undead severed hands, fast and dexterous they claw their victims.",
+   "provenance": {
+    "source": "2009Scape",
+    "file": "Server/src/main/content/global/skill/slayer/Tasks.java",
+    "commit": "4082f9d",
+    "enum": "CRAWLING_HAND"
+   },
+   "assignedBy": [
+    "Turael",
+    "Mazchna",
+    "Vannaka",
+    "Chaeldar"
+   ]
+  },
+  {
+   "id": "2009scape-slayer-task-crocodiles",
+   "skill": "Slayer",
+   "kind": "task",
+   "ordinal": 22,
+   "key": "CROCODILES",
+   "name": "Crocodiles",
+   "minCombatLevel": 50,
+   "level": 1,
+   "undead": false,
+   "dragon": false,
+   "quest": null,
+   "npcIds": [
+    1993,
+    6779
+   ],
+   "xpPerKill": {
+    "min": 63,
+    "max": 72
+   },
+   "tip": "Crocodiles are large reptiles which live near water. You'll want to have a stabbing weapon handy for puncturing their thick scaly hides.",
+   "provenance": {
+    "source": "2009Scape",
+    "file": "Server/src/main/content/global/skill/slayer/Tasks.java",
+    "commit": "4082f9d",
+    "enum": "CROCODILES"
+   },
+   "assignedBy": [
+    "Vannaka",
+    "Chaeldar"
+   ]
+  },
+  {
+   "id": "2009scape-slayer-task-dagannoths",
+   "skill": "Slayer",
+   "kind": "task",
+   "ordinal": 23,
+   "key": "DAGANNOTHS",
+   "name": "Dagannoths",
+   "minCombatLevel": 75,
+   "level": 1,
+   "undead": false,
+   "dragon": false,
+   "quest": "Horror from the Deep",
+   "npcIds": [
+    1338,
+    1339,
+    1340,
+    1341,
+    1342,
+    1343,
+    1344,
+    1345,
+    1346,
+    1347,
+    2454,
+    2455,
+    2456,
+    2881,
+    2882,
+    2883,
+    2887,
+    2888,
+    3591
+   ],
+   "xpPerKill": {
+    "min": 10,
+    "max": 255
+   },
+   "tip": "Dagannoth are large sea dwelling creatures which are very aggressive. You'll often find them in caves near sea water.",
+   "provenance": {
+    "source": "2009Scape",
+    "file": "Server/src/main/content/global/skill/slayer/Tasks.java",
+    "commit": "4082f9d",
+    "enum": "DAGANNOTHS"
+   },
+   "assignedBy": [
+    "Vannaka",
+    "Chaeldar",
+    "Sumona",
+    "Duradel"
+   ]
+  },
+  {
+   "id": "2009scape-slayer-task-dark-beasts",
+   "skill": "Slayer",
+   "kind": "task",
+   "ordinal": 24,
+   "key": "DARK_BEASTS",
+   "name": "Dark beasts",
+   "minCombatLevel": 90,
+   "level": 90,
+   "undead": false,
+   "dragon": false,
+   "quest": "Mourning's End Part II",
+   "npcIds": [
+    2783
+   ],
+   "xpPerKill": {
+    "min": 220,
+    "max": 220
+   },
+   "tip": "Dark Beasts are large, dog-like predators. Their massively muscled bodies protect them from crushing weapons.",
+   "provenance": {
+    "source": "2009Scape",
+    "file": "Server/src/main/content/global/skill/slayer/Tasks.java",
+    "commit": "4082f9d",
+    "enum": "DARK_BEASTS"
+   },
+   "assignedBy": [
+    "Duradel"
+   ]
+  },
+  {
+   "id": "2009scape-slayer-task-desert-lizards",
+   "skill": "Slayer",
+   "kind": "task",
+   "ordinal": 25,
+   "key": "DESERT_LIZARDS",
+   "name": "Desert lizards",
+   "minCombatLevel": 15,
+   "level": 22,
+   "undead": false,
+   "dragon": false,
+   "quest": null,
+   "npcIds": [
+    2803,
+    2804,
+    2805,
+    2806,
+    2807,
+    2808
+   ],
+   "xpPerKill": {
+    "min": 15,
+    "max": 40
+   },
+   "tip": "Lizards are large reptiles with tough skin. Those found in the desert will need you to douse them with freezing water to finish them off after a tough battle.",
+   "provenance": {
+    "source": "2009Scape",
+    "file": "Server/src/main/content/global/skill/slayer/Tasks.java",
+    "commit": "4082f9d",
+    "enum": "DESERT_LIZARDS"
+   },
+   "assignedBy": [
+    "Turael",
+    "Mazchna",
+    "Vannaka",
+    "Chaeldar"
+   ]
+  },
+  {
+   "id": "2009scape-slayer-task-dog",
+   "skill": "Slayer",
+   "kind": "task",
+   "ordinal": 26,
+   "key": "DOG",
+   "name": "Dog",
+   "minCombatLevel": 15,
+   "level": 1,
+   "undead": false,
+   "dragon": false,
+   "quest": null,
+   "npcIds": [
+    99,
+    3582,
+    1994,
+    1593,
+    1594
+   ],
+   "xpPerKill": {
+    "min": 10,
+    "max": 62
+   },
+   "tip": "Dogs are much like Wolves, they are pack creatures which will hunt in groups.",
+   "provenance": {
+    "source": "2009Scape",
+    "file": "Server/src/main/content/global/skill/slayer/Tasks.java",
+    "commit": "4082f9d",
+    "enum": "DOG"
+   },
+   "assignedBy": [
+    "Turael",
+    "Mazchna"
+   ]
+  },
+  {
+   "id": "2009scape-slayer-task-dust-devils",
+   "skill": "Slayer",
+   "kind": "task",
+   "ordinal": 27,
+   "key": "DUST_DEVILS",
+   "name": "Dust devils",
+   "minCombatLevel": 70,
+   "level": 65,
+   "undead": false,
+   "dragon": false,
+   "quest": null,
+   "npcIds": [
+    1624
+   ],
+   "xpPerKill": {
+    "min": 105,
+    "max": 105
+   },
+   "tip": "Dust Devils use clouds of dust, sand, ash and whatever else they can inhale to blind and disorientate their victims.",
+   "provenance": {
+    "source": "2009Scape",
+    "file": "Server/src/main/content/global/skill/slayer/Tasks.java",
+    "commit": "4082f9d",
+    "enum": "DUST_DEVILS"
+   },
+   "assignedBy": [
+    "Vannaka",
+    "Chaeldar",
+    "Sumona",
+    "Duradel"
+   ]
+  },
+  {
+   "id": "2009scape-slayer-task-dwarf",
+   "skill": "Slayer",
+   "kind": "task",
+   "ordinal": 28,
+   "key": "DWARF",
+   "name": "Dwarf",
+   "minCombatLevel": 6,
+   "level": 1,
+   "undead": false,
+   "dragon": false,
+   "quest": null,
+   "npcIds": [
+    118,
+    120,
+    121,
+    382,
+    3219,
+    3220,
+    3221,
+    3268,
+    3269,
+    3270,
+    3271,
+    3272,
+    3273,
+    3274,
+    3275,
+    3294,
+    3295,
+    4316,
+    5880,
+    5881,
+    5882,
+    5883,
+    5884,
+    5885,
+    2130,
+    2131,
+    2132,
+    2133,
+    3276,
+    3277,
+    3278,
+    3279,
+    119,
+    2423
+   ],
+   "xpPerKill": {
+    "min": 10,
+    "max": 61
+   },
+   "tip": "Dwarves are a small but tough race of miners, often using pickaxes to pierce their opponents armour.",
+   "provenance": {
+    "source": "2009Scape",
+    "file": "Server/src/main/content/global/skill/slayer/Tasks.java",
+    "commit": "4082f9d",
+    "enum": "DWARF"
+   },
+   "assignedBy": [
+    "Turael"
+   ]
+  },
+  {
+   "id": "2009scape-slayer-task-earth-warriors",
+   "skill": "Slayer",
+   "kind": "task",
+   "ordinal": 29,
+   "key": "EARTH_WARRIORS",
+   "name": "Earth warriors",
+   "minCombatLevel": 35,
+   "level": 1,
+   "undead": false,
+   "dragon": false,
+   "quest": null,
+   "npcIds": [
+    124
+   ],
+   "xpPerKill": {
+    "min": 54,
+    "max": 54
+   },
+   "tip": "Earth Warriors are a kind of earth elemental, grind them to dust with blunt weapons.",
+   "provenance": {
+    "source": "2009Scape",
+    "file": "Server/src/main/content/global/skill/slayer/Tasks.java",
+    "commit": "4082f9d",
+    "enum": "EARTH_WARRIORS"
+   },
+   "assignedBy": [
+    "Mazchna",
+    "Vannaka"
+   ]
+  },
+  {
+   "id": "2009scape-slayer-task-elves",
+   "skill": "Slayer",
+   "kind": "task",
+   "ordinal": 30,
+   "key": "ELVES",
+   "name": "Elves",
+   "minCombatLevel": 70,
+   "level": 1,
+   "undead": false,
+   "dragon": false,
+   "quest": "Regicide",
+   "npcIds": [
+    1183,
+    1184,
+    2359,
+    2360,
+    2361,
+    2362,
+    2373,
+    7438,
+    7439,
+    7440,
+    7441
+   ],
+   "xpPerKill": {
+    "min": 10,
+    "max": 91
+   },
+   "tip": "Elves are quick, agile, and vicious fighters which often favour bows and polearms.",
+   "provenance": {
+    "source": "2009Scape",
+    "file": "Server/src/main/content/global/skill/slayer/Tasks.java",
+    "commit": "4082f9d",
+    "enum": "ELVES"
+   },
+   "assignedBy": [
+    "Vannaka",
+    "Chaeldar",
+    "Sumona"
+   ]
+  },
+  {
+   "id": "2009scape-slayer-task-fever-spider",
+   "skill": "Slayer",
+   "kind": "task",
+   "ordinal": 31,
+   "key": "FEVER_SPIDER",
+   "name": "Fever spider",
+   "minCombatLevel": 1,
+   "level": 42,
+   "undead": false,
+   "dragon": false,
+   "quest": "Rum Deal",
+   "npcIds": [
+    2850
+   ],
+   "xpPerKill": {
+    "min": 40,
+    "max": 40
+   },
+   "tip": "Fever Spiders are giant spiders that carry the deadly Spider Fever. If you don't want to catch it I suggest you wear Slayer Gloves to fight them.",
+   "provenance": {
+    "source": "2009Scape",
+    "file": "Server/src/main/content/global/skill/slayer/Tasks.java",
+    "commit": "4082f9d",
+    "enum": "FEVER_SPIDER"
+   },
+   "assignedBy": []
+  },
+  {
+   "id": "2009scape-slayer-task-fire-giants",
+   "skill": "Slayer",
+   "kind": "task",
+   "ordinal": 32,
+   "key": "FIRE_GIANTS",
+   "name": "Fire giants",
+   "minCombatLevel": 65,
+   "level": 1,
+   "undead": false,
+   "dragon": false,
+   "quest": null,
+   "npcIds": [
+    110,
+    1582,
+    1583,
+    1584,
+    1585,
+    1586,
+    7003,
+    7004
+   ],
+   "xpPerKill": {
+    "min": 111,
+    "max": 111
+   },
+   "tip": "Like other giants, Fire Giants often wield large weapons learn to recognise what kind of weapon it is, and act accordingly.",
+   "provenance": {
+    "source": "2009Scape",
+    "file": "Server/src/main/content/global/skill/slayer/Tasks.java",
+    "commit": "4082f9d",
+    "enum": "FIRE_GIANTS"
+   },
+   "assignedBy": [
+    "Vannaka",
+    "Chaeldar",
+    "Sumona",
+    "Duradel"
+   ]
+  },
+  {
+   "id": "2009scape-slayer-task-flesh-crawlers",
+   "skill": "Slayer",
+   "kind": "task",
+   "ordinal": 33,
+   "key": "FLESH_CRAWLERS",
+   "name": "Flesh crawlers",
+   "minCombatLevel": 15,
+   "level": 1,
+   "undead": false,
+   "dragon": false,
+   "quest": null,
+   "npcIds": [
+    4389,
+    4390,
+    4391
+   ],
+   "xpPerKill": {
+    "min": 25,
+    "max": 25
+   },
+   "tip": "Flesh Crawlers are scavengers and will eat you - and anyone else, given the chance.",
+   "provenance": {
+    "source": "2009Scape",
+    "file": "Server/src/main/content/global/skill/slayer/Tasks.java",
+    "commit": "4082f9d",
+    "enum": "FLESH_CRAWLERS"
+   },
+   "assignedBy": [
+    "Mazchna"
+   ]
+  },
+  {
+   "id": "2009scape-slayer-task-gargoyles",
+   "skill": "Slayer",
+   "kind": "task",
+   "ordinal": 34,
+   "key": "GARGOYLES",
+   "name": "Gargoyles",
+   "minCombatLevel": 80,
+   "level": 75,
+   "undead": false,
+   "dragon": false,
+   "quest": null,
+   "npcIds": [
+    1610,
+    6389
+   ],
+   "xpPerKill": {
+    "min": 105,
+    "max": 105
+   },
+   "tip": "Gargoyles are winged creatures of stone. You'll need to fight them to near death before breaking them apart with a rock hammer.",
+   "provenance": {
+    "source": "2009Scape",
+    "file": "Server/src/main/content/global/skill/slayer/Tasks.java",
+    "commit": "4082f9d",
+    "enum": "GARGOYLES"
+   },
+   "assignedBy": [
+    "Chaeldar",
+    "Sumona",
+    "Duradel"
+   ]
+  },
+  {
+   "id": "2009scape-slayer-task-ghosts",
+   "skill": "Slayer",
+   "kind": "task",
+   "ordinal": 35,
+   "key": "GHOSTS",
+   "name": "Ghosts",
+   "minCombatLevel": 13,
+   "level": 1,
+   "undead": true,
+   "dragon": false,
+   "quest": null,
+   "npcIds": [
+    103,
+    104,
+    491,
+    1541,
+    1549,
+    2716,
+    2931,
+    4387,
+    388,
+    5342,
+    5343,
+    5344,
+    5345,
+    5346,
+    5347,
+    5348,
+    1698,
+    5349,
+    5350,
+    5351,
+    5352,
+    5369,
+    5370,
+    5371,
+    5372,
+    5373,
+    5374,
+    5572,
+    6094,
+    6095,
+    6096,
+    6097,
+    6098,
+    6504,
+    13645,
+    13466,
+    13467,
+    13468,
+    13469,
+    13470,
+    13471,
+    13472,
+    13473,
+    13474,
+    13475,
+    13476,
+    13477,
+    13478,
+    13479,
+    13480,
+    13481
+   ],
+   "xpPerKill": {
+    "min": 10,
+    "max": 51
+   },
+   "tip": "Ghosts are undead so magic is your best bet against them, there is even a spell specially for fighting the undead.",
+   "provenance": {
+    "source": "2009Scape",
+    "file": "Server/src/main/content/global/skill/slayer/Tasks.java",
+    "commit": "4082f9d",
+    "enum": "GHOSTS"
+   },
+   "assignedBy": [
+    "Turael",
+    "Mazchna"
+   ]
+  },
+  {
+   "id": "2009scape-slayer-task-ghouls",
+   "skill": "Slayer",
+   "kind": "task",
+   "ordinal": 36,
+   "key": "GHOULS",
+   "name": "Ghouls",
+   "minCombatLevel": 25,
+   "level": 1,
+   "undead": false,
+   "dragon": false,
+   "quest": null,
+   "npcIds": [
+    1218,
+    3059
+   ],
+   "xpPerKill": {
+    "min": 50,
+    "max": 100
+   },
+   "tip": "Ghouls aren't undead but they are stronger and tougher than they look. However they're also very cowardly and will run if they're losing a fight.",
+   "provenance": {
+    "source": "2009Scape",
+    "file": "Server/src/main/content/global/skill/slayer/Tasks.java",
+    "commit": "4082f9d",
+    "enum": "GHOULS"
+   },
+   "assignedBy": [
+    "Mazchna",
+    "Vannaka"
+   ]
+  },
+  {
+   "id": "2009scape-slayer-task-goblins",
+   "skill": "Slayer",
+   "kind": "task",
+   "ordinal": 37,
+   "key": "GOBLINS",
+   "name": "Goblins",
+   "minCombatLevel": 1,
+   "level": 1,
+   "undead": false,
+   "dragon": false,
+   "quest": null,
+   "npcIds": [
+    100,
+    101,
+    102,
+    444,
+    445,
+    489,
+    1769,
+    1770,
+    1771,
+    1772,
+    1773,
+    1774,
+    1775,
+    1776,
+    2274,
+    2275,
+    2276,
+    2277,
+    2278,
+    2279,
+    2280,
+    2281,
+    2678,
+    2679,
+    2680,
+    2681,
+    3060,
+    3264,
+    3265,
+    3266,
+    3267,
+    3413,
+    3414,
+    3415,
+    3726,
+    4261,
+    4262,
+    4263,
+    4264,
+    4265,
+    4266,
+    4267,
+    4268,
+    4269,
+    4270,
+    4271,
+    4272,
+    4273,
+    4274,
+    4275,
+    4276,
+    4407,
+    4408,
+    4409,
+    4410,
+    4411,
+    4412,
+    4479,
+    4480,
+    4481,
+    4482,
+    4483,
+    4484,
+    4485,
+    4486,
+    4487,
+    4488,
+    4489,
+    4490,
+    4491,
+    4492,
+    4499,
+    4633,
+    4634,
+    4635,
+    4636,
+    4637,
+    5786,
+    5824,
+    5855,
+    5856,
+    6125,
+    6126,
+    6132,
+    6133,
+    6279,
+    6280,
+    6281,
+    6282,
+    6283,
+    6402,
+    6403,
+    6404,
+    6405,
+    6406,
+    6407,
+    6408,
+    6409,
+    6410,
+    6411,
+    6412,
+    6413,
+    6414,
+    6415,
+    6416,
+    6417,
+    6418,
+    6419,
+    6420,
+    6421,
+    6422,
+    6423,
+    6424,
+    6425,
+    6426,
+    6427,
+    6428,
+    6429,
+    6430,
+    6431,
+    6432,
+    6433,
+    6434,
+    6435,
+    6436,
+    6437,
+    6438,
+    6439,
+    6440,
+    6441,
+    6442,
+    6443,
+    6444,
+    6445,
+    6446,
+    6447,
+    6448,
+    6449,
+    6450,
+    6451,
+    6452,
+    6453,
+    6454,
+    6455,
+    6456,
+    6457,
+    6458,
+    6459,
+    6460,
+    6461,
+    6462,
+    6463,
+    6464,
+    6465,
+    6466,
+    6467,
+    6490,
+    6491,
+    6492,
+    6493,
+    6494,
+    6495,
+    6496,
+    6497
+   ],
+   "xpPerKill": {
+    "min": 5,
+    "max": 43
+   },
+   "tip": "Goblins are mostly just annoying, but they can be vicious. Watch out for the spears they sometimes carry.",
+   "provenance": {
+    "source": "2009Scape",
+    "file": "Server/src/main/content/global/skill/slayer/Tasks.java",
+    "commit": "4082f9d",
+    "enum": "GOBLINS"
+   },
+   "assignedBy": [
+    "Turael"
+   ]
+  },
+  {
+   "id": "2009scape-slayer-task-goraks",
+   "skill": "Slayer",
+   "kind": "task",
+   "ordinal": 38,
+   "key": "GORAKS",
+   "name": "Goraks",
+   "minCombatLevel": 70,
+   "level": 1,
+   "undead": false,
+   "dragon": false,
+   "quest": "Fairytale I - Growing Pains",
+   "npcIds": [
+    4418,
+    6218
+   ],
+   "xpPerKill": {
+    "min": 112,
+    "max": 112
+   },
+   "tip": "Goraks are extremely aggressive creatures. They have been imprisoned on an alternative plane, which is only accessible by using the fairyrings. Be extremely careful, their touch drains health as well as skills!",
+   "provenance": {
+    "source": "2009Scape",
+    "file": "Server/src/main/content/global/skill/slayer/Tasks.java",
+    "commit": "4082f9d",
+    "enum": "GORAKS"
+   },
+   "assignedBy": [
+    "Duradel"
+   ]
+  },
+  {
+   "id": "2009scape-slayer-task-greater-demons",
+   "skill": "Slayer",
+   "kind": "task",
+   "ordinal": 39,
+   "key": "GREATER_DEMONS",
+   "name": "Greater demons",
+   "minCombatLevel": 75,
+   "level": 1,
+   "undead": false,
+   "dragon": false,
+   "quest": null,
+   "npcIds": [
+    83,
+    4698,
+    4699,
+    4700,
+    4701,
+    6204
+   ],
+   "xpPerKill": {
+    "min": 87,
+    "max": 142
+   },
+   "tip": "Greater Demons are magic creatures so they are weak to magical attacks. Though not the strongest demon, they are still dangerous.",
+   "provenance": {
+    "source": "2009Scape",
+    "file": "Server/src/main/content/global/skill/slayer/Tasks.java",
+    "commit": "4082f9d",
+    "enum": "GREATER_DEMONS"
+   },
+   "assignedBy": [
+    "Chaeldar",
+    "Sumona",
+    "Duradel"
+   ]
+  },
+  {
+   "id": "2009scape-slayer-task-green-dragons",
+   "skill": "Slayer",
+   "kind": "task",
+   "ordinal": 40,
+   "key": "GREEN_DRAGONS",
+   "name": "Green dragons",
+   "minCombatLevel": 52,
+   "level": 1,
+   "undead": false,
+   "dragon": true,
+   "quest": null,
+   "npcIds": [
+    941,
+    4677,
+    4678,
+    4679,
+    4680,
+    5362,
+    742
+   ],
+   "xpPerKill": {
+    "min": 75,
+    "max": 175
+   },
+   "tip": "Green Dragons are the weakest dragon but still very powerful, watch out for their fiery breath.",
+   "provenance": {
+    "source": "2009Scape",
+    "file": "Server/src/main/content/global/skill/slayer/Tasks.java",
+    "commit": "4082f9d",
+    "enum": "GREEN_DRAGONS"
+   },
+   "assignedBy": [
+    "Vannaka"
+   ]
+  },
+  {
+   "id": "2009scape-slayer-task-harpie-bug-swarms",
+   "skill": "Slayer",
+   "kind": "task",
+   "ordinal": 41,
+   "key": "HARPIE_BUG_SWARMS",
+   "name": "Harpie bug swarms",
+   "minCombatLevel": 45,
+   "level": 33,
+   "undead": false,
+   "dragon": false,
+   "quest": null,
+   "npcIds": [
+    3153
+   ],
+   "xpPerKill": {
+    "min": 25,
+    "max": 25
+   },
+   "tip": "Harpie Bug Swarms are pesky critters that are hard to hit. You need a lit bug lantern to distract them with its hypnotic light.",
+   "provenance": {
+    "source": "2009Scape",
+    "file": "Server/src/main/content/global/skill/slayer/Tasks.java",
+    "commit": "4082f9d",
+    "enum": "HARPIE_BUG_SWARMS"
+   },
+   "assignedBy": [
+    "Vannaka",
+    "Chaeldar"
+   ]
+  },
+  {
+   "id": "2009scape-slayer-task-hellhounds",
+   "skill": "Slayer",
+   "kind": "task",
+   "ordinal": 42,
+   "key": "HELLHOUNDS",
+   "name": "Hellhounds",
+   "minCombatLevel": 75,
+   "level": 1,
+   "undead": false,
+   "dragon": false,
+   "quest": null,
+   "npcIds": [
+    49,
+    3586,
+    6210
+   ],
+   "xpPerKill": {
+    "min": 116,
+    "max": 116
+   },
+   "tip": "Hellhounds are a cross between Dogs and Demons, they are dangerous with a fierce bite.",
+   "provenance": {
+    "source": "2009Scape",
+    "file": "Server/src/main/content/global/skill/slayer/Tasks.java",
+    "commit": "4082f9d",
+    "enum": "HELLHOUNDS"
+   },
+   "assignedBy": [
+    "Vannaka",
+    "Chaeldar",
+    "Sumona",
+    "Duradel"
+   ]
+  },
+  {
+   "id": "2009scape-slayer-task-hill-giants",
+   "skill": "Slayer",
+   "kind": "task",
+   "ordinal": 43,
+   "key": "HILL_GIANTS",
+   "name": "Hill giants",
+   "minCombatLevel": 25,
+   "level": 1,
+   "undead": false,
+   "dragon": false,
+   "quest": null,
+   "npcIds": [
+    117,
+    4689,
+    4690,
+    3058,
+    4691,
+    4692,
+    4693
+   ],
+   "xpPerKill": {
+    "min": 35,
+    "max": 70
+   },
+   "tip": "Hill Giants often wield large weapons, learn to recognise what kind of weapon it is and act accordingly.",
+   "provenance": {
+    "source": "2009Scape",
+    "file": "Server/src/main/content/global/skill/slayer/Tasks.java",
+    "commit": "4082f9d",
+    "enum": "HILL_GIANTS"
+   },
+   "assignedBy": [
+    "Mazchna",
+    "Vannaka"
+   ]
+  },
+  {
+   "id": "2009scape-slayer-task-hobgoblins",
+   "skill": "Slayer",
+   "kind": "task",
+   "ordinal": 44,
+   "key": "HOBGOBLINS",
+   "name": "Hobgoblins",
+   "minCombatLevel": 20,
+   "level": 1,
+   "undead": false,
+   "dragon": false,
+   "quest": null,
+   "npcIds": [
+    122,
+    123,
+    2685,
+    2686,
+    3061,
+    6608,
+    6642,
+    6661,
+    6684,
+    6710,
+    6722,
+    6727,
+    2687,
+    2688,
+    3583,
+    4898,
+    6275
+   ],
+   "xpPerKill": {
+    "min": 29,
+    "max": 72
+   },
+   "tip": "Hobgoblins are sneaky underhanded creatures, they often wield spears and some times carry javelins too.",
+   "provenance": {
+    "source": "2009Scape",
+    "file": "Server/src/main/content/global/skill/slayer/Tasks.java",
+    "commit": "4082f9d",
+    "enum": "HOBGOBLINS"
+   },
+   "assignedBy": [
+    "Mazchna"
+   ]
+  },
+  {
+   "id": "2009scape-slayer-task-ice-fiends",
+   "skill": "Slayer",
+   "kind": "task",
+   "ordinal": 45,
+   "key": "ICE_FIENDS",
+   "name": "Ice fiends",
+   "minCombatLevel": 20,
+   "level": 1,
+   "undead": false,
+   "dragon": false,
+   "quest": null,
+   "npcIds": [
+    3406,
+    6217,
+    7714,
+    7715,
+    7716
+   ],
+   "xpPerKill": {
+    "min": 15,
+    "max": 171
+   },
+   "tip": "Icefiends are beings of ice and freezing rock, they're quick and agile so you'll want to be careful when getting close to them.",
+   "provenance": {
+    "source": "2009Scape",
+    "file": "Server/src/main/content/global/skill/slayer/Tasks.java",
+    "commit": "4082f9d",
+    "enum": "ICE_FIENDS"
+   },
+   "assignedBy": [
+    "Turael"
+   ]
+  },
+  {
+   "id": "2009scape-slayer-task-ice-giants",
+   "skill": "Slayer",
+   "kind": "task",
+   "ordinal": 46,
+   "key": "ICE_GIANTS",
+   "name": "Ice giants",
+   "minCombatLevel": 50,
+   "level": 1,
+   "undead": false,
+   "dragon": false,
+   "quest": null,
+   "npcIds": [
+    111,
+    3072,
+    4685,
+    4686,
+    4687
+   ],
+   "xpPerKill": {
+    "min": 70,
+    "max": 70
+   },
+   "tip": "Like other giants, Ice Giants often wield large weapons, learn to recognise what kind of weapon it is and act accordingly.",
+   "provenance": {
+    "source": "2009Scape",
+    "file": "Server/src/main/content/global/skill/slayer/Tasks.java",
+    "commit": "4082f9d",
+    "enum": "ICE_GIANTS"
+   },
+   "assignedBy": [
+    "Vannaka"
+   ]
+  },
+  {
+   "id": "2009scape-slayer-task-ice-warrior",
+   "skill": "Slayer",
+   "kind": "task",
+   "ordinal": 47,
+   "key": "ICE_WARRIOR",
+   "name": "Ice warrior",
+   "minCombatLevel": 45,
+   "level": 1,
+   "undead": false,
+   "dragon": false,
+   "quest": null,
+   "npcIds": [
+    125,
+    145,
+    3073
+   ],
+   "xpPerKill": {
+    "min": 59,
+    "max": 59
+   },
+   "tip": "Ice Warriors are a kind of ice elemental, shatter them with blunt weapons or melt them with fire.",
+   "provenance": {
+    "source": "2009Scape",
+    "file": "Server/src/main/content/global/skill/slayer/Tasks.java",
+    "commit": "4082f9d",
+    "enum": "ICE_WARRIOR"
+   },
+   "assignedBy": [
+    "Mazchna",
+    "Vannaka"
+   ]
+  },
+  {
+   "id": "2009scape-slayer-task-infernal-mages",
+   "skill": "Slayer",
+   "kind": "task",
+   "ordinal": 48,
+   "key": "INFERNAL_MAGES",
+   "name": "Infernal mages",
+   "minCombatLevel": 40,
+   "level": 45,
+   "undead": false,
+   "dragon": false,
+   "quest": null,
+   "npcIds": [
+    1643,
+    1644,
+    1645,
+    1646,
+    1647
+   ],
+   "xpPerKill": {
+    "min": 60,
+    "max": 60
+   },
+   "tip": "Infernal Mages are dangerous spell users, beware of their magic spells and go properly prepared",
+   "provenance": {
+    "source": "2009Scape",
+    "file": "Server/src/main/content/global/skill/slayer/Tasks.java",
+    "commit": "4082f9d",
+    "enum": "INFERNAL_MAGES"
+   },
+   "assignedBy": [
+    "Vannaka",
+    "Chaeldar"
+   ]
+  },
+  {
+   "id": "2009scape-slayer-task-iron-dragons",
+   "skill": "Slayer",
+   "kind": "task",
+   "ordinal": 49,
+   "key": "IRON_DRAGONS",
+   "name": "Iron dragons",
+   "minCombatLevel": 80,
+   "level": 1,
+   "undead": false,
+   "dragon": true,
+   "quest": null,
+   "npcIds": [
+    1591
+   ],
+   "xpPerKill": {
+    "min": 165,
+    "max": 165
+   },
+   "tip": "Iron Dragons are some of the weaker metallic dragons, their iron scales are far thicker than normal iron armour.",
+   "provenance": {
+    "source": "2009Scape",
+    "file": "Server/src/main/content/global/skill/slayer/Tasks.java",
+    "commit": "4082f9d",
+    "enum": "IRON_DRAGONS"
+   },
+   "assignedBy": [
+    "Chaeldar",
+    "Sumona",
+    "Duradel"
+   ]
+  },
+  {
+   "id": "2009scape-slayer-task-jellies",
+   "skill": "Slayer",
+   "kind": "task",
+   "ordinal": 50,
+   "key": "JELLIES",
+   "name": "Jellies",
+   "minCombatLevel": 57,
+   "level": 52,
+   "undead": false,
+   "dragon": false,
+   "quest": null,
+   "npcIds": [
+    1637,
+    1638,
+    1639,
+    1640,
+    1641,
+    1642
+   ],
+   "xpPerKill": {
+    "min": 70,
+    "max": 140
+   },
+   "tip": "Jellies are nasty cube-like gelatinous creatures which absorb everything they come across into themselves.",
+   "provenance": {
+    "source": "2009Scape",
+    "file": "Server/src/main/content/global/skill/slayer/Tasks.java",
+    "commit": "4082f9d",
+    "enum": "JELLIES"
+   },
+   "assignedBy": [
+    "Vannaka",
+    "Chaeldar"
+   ]
+  },
+  {
+   "id": "2009scape-slayer-task-jungle-horrors",
+   "skill": "Slayer",
+   "kind": "task",
+   "ordinal": 51,
+   "key": "JUNGLE_HORRORS",
+   "name": "Jungle horrors",
+   "minCombatLevel": 65,
+   "level": 1,
+   "undead": false,
+   "dragon": false,
+   "quest": "Cabin Fever",
+   "npcIds": [
+    4348,
+    4349,
+    4350,
+    4351,
+    4352
+   ],
+   "xpPerKill": {
+    "min": 45,
+    "max": 45
+   },
+   "tip": "Jungle Horrors can be found all over Mos Le'Harmless. They are strong and aggressive, so watch out!",
+   "provenance": {
+    "source": "2009Scape",
+    "file": "Server/src/main/content/global/skill/slayer/Tasks.java",
+    "commit": "4082f9d",
+    "enum": "JUNGLE_HORRORS"
+   },
+   "assignedBy": [
+    "Vannaka",
+    "Chaeldar"
+   ]
+  },
+  {
+   "id": "2009scape-slayer-task-kalphites",
+   "skill": "Slayer",
+   "kind": "task",
+   "ordinal": 52,
+   "key": "KALPHITES",
+   "name": "Kalphites",
+   "minCombatLevel": 15,
+   "level": 1,
+   "undead": false,
+   "dragon": false,
+   "quest": null,
+   "npcIds": [
+    1153,
+    1154,
+    1155,
+    1156,
+    1157,
+    1159,
+    1160,
+    1161
+   ],
+   "xpPerKill": {
+    "min": 40,
+    "max": 255
+   },
+   "tip": "Kalphites are large insects which live in great hives under the desert sands.",
+   "provenance": {
+    "source": "2009Scape",
+    "file": "Server/src/main/content/global/skill/slayer/Tasks.java",
+    "commit": "4082f9d",
+    "enum": "KALPHITES"
+   },
+   "assignedBy": [
+    "Turael",
+    "Mazchna",
+    "Vannaka",
+    "Chaeldar",
+    "Sumona",
+    "Duradel"
+   ]
+  },
+  {
+   "id": "2009scape-slayer-task-killerwatts",
+   "skill": "Slayer",
+   "kind": "task",
+   "ordinal": 53,
+   "key": "KILLERWATTS",
+   "name": "Killerwatts",
+   "minCombatLevel": 1,
+   "level": 37,
+   "undead": false,
+   "dragon": false,
+   "quest": "Ernest the Chicken",
+   "npcIds": [
+    3201,
+    3202
+   ],
+   "xpPerKill": {
+    "min": 51,
+    "max": 51
+   },
+   "tip": "Killerwatts store huge amounts of energy in their bodies, which is released if they are touched. You'll need to wear heavily insulated boots to counter this shocking effect.",
+   "provenance": {
+    "source": "2009Scape",
+    "file": "Server/src/main/content/global/skill/slayer/Tasks.java",
+    "commit": "4082f9d",
+    "enum": "KILLERWATTS"
+   },
+   "assignedBy": [
+    "Vannaka"
+   ]
+  },
+  {
+   "id": "2009scape-slayer-task-kurasks",
+   "skill": "Slayer",
+   "kind": "task",
+   "ordinal": 54,
+   "key": "KURASKS",
+   "name": "Kurasks",
+   "minCombatLevel": 65,
+   "level": 70,
+   "undead": false,
+   "dragon": false,
+   "quest": null,
+   "npcIds": [
+    1608,
+    1609,
+    4229,
+    7805,
+    7797
+   ],
+   "xpPerKill": {
+    "min": 97,
+    "max": 97
+   },
+   "tip": "Kurasks are large brutal creatures with very thick hides. You'll need a Leaf-Tipped Spear Sword or Battle-axe, Broad Arrows, or a Magic Dart to harm them.",
+   "provenance": {
+    "source": "2009Scape",
+    "file": "Server/src/main/content/global/skill/slayer/Tasks.java",
+    "commit": "4082f9d",
+    "enum": "KURASKS"
+   },
+   "assignedBy": [
+    "Vannaka",
+    "Chaeldar",
+    "Sumona"
+   ]
+  },
+  {
+   "id": "2009scape-slayer-task-lesser-demons",
+   "skill": "Slayer",
+   "kind": "task",
+   "ordinal": 55,
+   "key": "LESSER_DEMONS",
+   "name": "Lesser demons",
+   "minCombatLevel": 60,
+   "level": 1,
+   "undead": false,
+   "dragon": false,
+   "quest": null,
+   "npcIds": [
+    82,
+    6203,
+    3064,
+    4694,
+    4695,
+    6206,
+    4696,
+    4697,
+    6101
+   ],
+   "xpPerKill": {
+    "min": 79,
+    "max": 255
+   },
+   "tip": "Lesser Demons are magic creatures so they are weak to magical attacks. Though they're relatively weak they are still dangerous.",
+   "provenance": {
+    "source": "2009Scape",
+    "file": "Server/src/main/content/global/skill/slayer/Tasks.java",
+    "commit": "4082f9d",
+    "enum": "LESSER_DEMONS"
+   },
+   "assignedBy": [
+    "Vannaka",
+    "Chaeldar"
+   ]
+  },
+  {
+   "id": "2009scape-slayer-task-minotaurs",
+   "skill": "Slayer",
+   "kind": "task",
+   "ordinal": 56,
+   "key": "MINOTAURS",
+   "name": "Minotaurs",
+   "minCombatLevel": 7,
+   "level": 1,
+   "undead": false,
+   "dragon": false,
+   "quest": null,
+   "npcIds": [
+    4404,
+    4405,
+    4406
+   ],
+   "xpPerKill": {
+    "min": 10,
+    "max": 22
+   },
+   "tip": "Minotaurs are large manlike creatures but you'll want to be careful of their horns.",
+   "provenance": {
+    "source": "2009Scape",
+    "file": "Server/src/main/content/global/skill/slayer/Tasks.java",
+    "commit": "4082f9d",
+    "enum": "MINOTAURS"
+   },
+   "assignedBy": [
+    "Turael"
+   ]
+  },
+  {
+   "id": "2009scape-slayer-task-mithril-dragons",
+   "skill": "Slayer",
+   "kind": "task",
+   "ordinal": 57,
+   "key": "MITHRIL_DRAGONS",
+   "name": "Mithril dragons",
+   "minCombatLevel": 60,
+   "level": 1,
+   "undead": false,
+   "dragon": true,
+   "quest": null,
+   "npcIds": [
+    5363
+   ],
+   "xpPerKill": {
+    "min": 254,
+    "max": 254
+   },
+   "tip": "Mithril dragons are more vulnerable to magic and to stab-based melee attacks than to anything else.",
+   "provenance": {
+    "source": "2009Scape",
+    "file": "Server/src/main/content/global/skill/slayer/Tasks.java",
+    "commit": "4082f9d",
+    "enum": "MITHRIL_DRAGONS"
+   },
+   "assignedBy": [
+    "Duradel"
+   ]
+  },
+  {
+   "id": "2009scape-slayer-task-mogres",
+   "skill": "Slayer",
+   "kind": "task",
+   "ordinal": 58,
+   "key": "MOGRES",
+   "name": "Mogres",
+   "minCombatLevel": 1,
+   "level": 32,
+   "undead": false,
+   "dragon": false,
+   "quest": null,
+   "npcIds": [
+    114
+   ],
+   "xpPerKill": {
+    "min": 60,
+    "max": 60
+   },
+   "tip": "Mogres are a type of aquatic Ogre that is often mistaken for a giant mudskipper. You have to force them out of the water with a fishing explosive.",
+   "provenance": {
+    "source": "2009Scape",
+    "file": "Server/src/main/content/global/skill/slayer/Tasks.java",
+    "commit": "4082f9d",
+    "enum": "MOGRES"
+   },
+   "assignedBy": [
+    "Mazchna",
+    "Vannaka",
+    "Chaeldar"
+   ]
+  },
+  {
+   "id": "2009scape-slayer-task-molanisks",
+   "skill": "Slayer",
+   "kind": "task",
+   "ordinal": 59,
+   "key": "MOLANISKS",
+   "name": "Molanisks",
+   "minCombatLevel": 1,
+   "level": 39,
+   "undead": false,
+   "dragon": false,
+   "quest": "Death to the Dorgeshuun",
+   "npcIds": [
+    5751
+   ],
+   "xpPerKill": {
+    "min": 52,
+    "max": 52
+   },
+   "tip": "Molanisks are subterranean creatures. You can find them in caves deep below the ground. I heard that the goblins have recently had trouble with some, but they use a bell of some sort to deal with them.",
+   "provenance": {
+    "source": "2009Scape",
+    "file": "Server/src/main/content/global/skill/slayer/Tasks.java",
+    "commit": "4082f9d",
+    "enum": "MOLANISKS"
+   },
+   "assignedBy": []
+  },
+  {
+   "id": "2009scape-slayer-task-monkeys",
+   "skill": "Slayer",
+   "kind": "task",
+   "ordinal": 60,
+   "key": "MONKEYS",
+   "name": "Monkeys",
+   "minCombatLevel": 1,
+   "level": 1,
+   "undead": false,
+   "dragon": false,
+   "quest": null,
+   "npcIds": [
+    132,
+    1463,
+    1464,
+    2301,
+    4344,
+    4363,
+    6943,
+    7211,
+    7213,
+    7215,
+    7217,
+    7219,
+    7221,
+    7223,
+    7225,
+    7227,
+    1455,
+    1459,
+    1460,
+    1456,
+    1457,
+    1458
+   ],
+   "xpPerKill": {
+    "min": 6,
+    "max": 130
+   },
+   "tip": "Monkeys are tricky creatures, they are agile and fairly fast. Learn to anticipate their movements.",
+   "provenance": {
+    "source": "2009Scape",
+    "file": "Server/src/main/content/global/skill/slayer/Tasks.java",
+    "commit": "4082f9d",
+    "enum": "MONKEYS"
+   },
+   "assignedBy": [
+    "Turael"
+   ]
+  },
+  {
+   "id": "2009scape-slayer-task-moss-giants",
+   "skill": "Slayer",
+   "kind": "task",
+   "ordinal": 61,
+   "key": "MOSS_GIANTS",
+   "name": "Moss giants",
+   "minCombatLevel": 40,
+   "level": 1,
+   "undead": false,
+   "dragon": false,
+   "quest": null,
+   "npcIds": [
+    112,
+    1587,
+    1588,
+    1681,
+    4534,
+    4688,
+    4706
+   ],
+   "xpPerKill": {
+    "min": 60,
+    "max": 120
+   },
+   "tip": "Like other giants, Moss Giants often wield large weapons, learn to recognise what kind of weapon it is and act accordingly.",
+   "provenance": {
+    "source": "2009Scape",
+    "file": "Server/src/main/content/global/skill/slayer/Tasks.java",
+    "commit": "4082f9d",
+    "enum": "MOSS_GIANTS"
+   },
+   "assignedBy": [
+    "Vannaka"
+   ]
+  },
+  {
+   "id": "2009scape-slayer-task-mutated-zygomites",
+   "skill": "Slayer",
+   "kind": "task",
+   "ordinal": 62,
+   "key": "MUTATED_ZYGOMITES",
+   "name": "Mutated zygomites",
+   "minCombatLevel": 1,
+   "level": 57,
+   "undead": false,
+   "dragon": false,
+   "quest": "Lost City",
+   "npcIds": [
+    3346,
+    3347
+   ],
+   "xpPerKill": {
+    "min": 60,
+    "max": 75
+   },
+   "tip": "Mutated Zygomites are hard to destroy. They regenerate quickly so you will need to finish them with fungicide.",
+   "provenance": {
+    "source": "2009Scape",
+    "file": "Server/src/main/content/global/skill/slayer/Tasks.java",
+    "commit": "4082f9d",
+    "enum": "MUTATED_ZYGOMITES"
+   },
+   "assignedBy": []
+  },
+  {
+   "id": "2009scape-slayer-task-nechryaels",
+   "skill": "Slayer",
+   "kind": "task",
+   "ordinal": 63,
+   "key": "NECHRYAELS",
+   "name": "Nechryaels",
+   "minCombatLevel": 85,
+   "level": 80,
+   "undead": false,
+   "dragon": false,
+   "quest": null,
+   "npcIds": [
+    1613
+   ],
+   "xpPerKill": {
+    "min": 105,
+    "max": 105
+   },
+   "tip": "Nechryael are demons of decay which summon small winged beings to help them fight their victims.",
+   "provenance": {
+    "source": "2009Scape",
+    "file": "Server/src/main/content/global/skill/slayer/Tasks.java",
+    "commit": "4082f9d",
+    "enum": "NECHRYAELS"
+   },
+   "assignedBy": [
+    "Chaeldar",
+    "Sumona",
+    "Duradel"
+   ]
+  },
+  {
+   "id": "2009scape-slayer-task-ogres",
+   "skill": "Slayer",
+   "kind": "task",
+   "ordinal": 64,
+   "key": "OGRES",
+   "name": "Ogres",
+   "minCombatLevel": 40,
+   "level": 1,
+   "undead": false,
+   "dragon": false,
+   "quest": null,
+   "npcIds": [
+    115,
+    374,
+    2044,
+    2045,
+    2046,
+    2047,
+    2048,
+    2049,
+    2050,
+    2051,
+    2052,
+    2053,
+    2054,
+    2055,
+    2056,
+    2057,
+    2060,
+    2801,
+    3419,
+    7078,
+    7079,
+    7080,
+    7081,
+    7082
+   ],
+   "xpPerKill": {
+    "min": 60,
+    "max": 100
+   },
+   "tip": "Ogres are brutal creatures, favouring large blunt maces and clubs they often attack without warning.",
+   "provenance": {
+    "source": "2009Scape",
+    "file": "Server/src/main/content/global/skill/slayer/Tasks.java",
+    "commit": "4082f9d",
+    "enum": "OGRES"
+   },
+   "assignedBy": [
+    "Vannaka"
+   ]
+  },
+  {
+   "id": "2009scape-slayer-task-otherwordly-being",
+   "skill": "Slayer",
+   "kind": "task",
+   "ordinal": 65,
+   "key": "OTHERWORDLY_BEING",
+   "name": "Otherwordly being",
+   "minCombatLevel": 40,
+   "level": 1,
+   "undead": false,
+   "dragon": false,
+   "quest": null,
+   "npcIds": [
+    126
+   ],
+   "xpPerKill": {
+    "min": 64,
+    "max": 64
+   },
+   "tip": "Otherworldly Beings are ethereal beings making them weak to magical attack.",
+   "provenance": {
+    "source": "2009Scape",
+    "file": "Server/src/main/content/global/skill/slayer/Tasks.java",
+    "commit": "4082f9d",
+    "enum": "OTHERWORDLY_BEING"
+   },
+   "assignedBy": [
+    "Vannaka"
+   ]
+  },
+  {
+   "id": "2009scape-slayer-task-pyrefiends",
+   "skill": "Slayer",
+   "kind": "task",
+   "ordinal": 66,
+   "key": "PYREFIENDS",
+   "name": "Pyrefiends",
+   "minCombatLevel": 25,
+   "level": 30,
+   "undead": false,
+   "dragon": false,
+   "quest": null,
+   "npcIds": [
+    1633,
+    1634,
+    1635,
+    1636,
+    6216,
+    6631,
+    6641,
+    6660,
+    6668,
+    6683,
+    6709,
+    6721
+   ],
+   "xpPerKill": {
+    "min": 45,
+    "max": 48
+   },
+   "tip": "Pyrefiends are beings of fire and molten rock, they're quick and agile so you'll want to be careful when getting close to them.",
+   "provenance": {
+    "source": "2009Scape",
+    "file": "Server/src/main/content/global/skill/slayer/Tasks.java",
+    "commit": "4082f9d",
+    "enum": "PYREFIENDS"
+   },
+   "assignedBy": [
+    "Mazchna",
+    "Vannaka",
+    "Chaeldar"
+   ]
+  },
+  {
+   "id": "2009scape-slayer-task-red-dragons",
+   "skill": "Slayer",
+   "kind": "task",
+   "ordinal": 67,
+   "key": "RED_DRAGONS",
+   "name": "Red dragons",
+   "minCombatLevel": 1,
+   "level": 1,
+   "undead": false,
+   "dragon": false,
+   "quest": null,
+   "npcIds": [
+    53,
+    1589,
+    3588,
+    4667,
+    4668,
+    4669,
+    4670,
+    4671,
+    4672
+   ],
+   "xpPerKill": {
+    "min": 50,
+    "max": 140
+   },
+   "tip": "Red Dragons are very powerful, stronger than most dragons, watch out for their fiery breath.",
+   "provenance": {
+    "source": "2009Scape",
+    "file": "Server/src/main/content/global/skill/slayer/Tasks.java",
+    "commit": "4082f9d",
+    "enum": "RED_DRAGONS"
+   },
+   "assignedBy": [
+    "Sumona"
+   ]
+  },
+  {
+   "id": "2009scape-slayer-task-rock-slugs",
+   "skill": "Slayer",
+   "kind": "task",
+   "ordinal": 68,
+   "key": "ROCK_SLUGS",
+   "name": "Rock slugs",
+   "minCombatLevel": 20,
+   "level": 20,
+   "undead": false,
+   "dragon": false,
+   "quest": null,
+   "npcIds": [
+    1631,
+    1632
+   ],
+   "xpPerKill": {
+    "min": 30,
+    "max": 30
+   },
+   "tip": "Rockslugs are strange stoney slugs. You'll need to fight them to near death before finishing them off with Salt.",
+   "provenance": {
+    "source": "2009Scape",
+    "file": "Server/src/main/content/global/skill/slayer/Tasks.java",
+    "commit": "4082f9d",
+    "enum": "ROCK_SLUGS"
+   },
+   "assignedBy": [
+    "Mazchna",
+    "Vannaka",
+    "Chaeldar"
+   ]
+  },
+  {
+   "id": "2009scape-slayer-task-scabarites",
+   "skill": "Slayer",
+   "kind": "task",
+   "ordinal": 69,
+   "key": "SCABARITES",
+   "name": "Scabarites",
+   "minCombatLevel": 1,
+   "level": 1,
+   "undead": false,
+   "dragon": false,
+   "quest": "Contact!",
+   "npcIds": [
+    2001,
+    4500,
+    5251,
+    5252,
+    5255,
+    5256,
+    5250,
+    5254,
+    6777,
+    6778,
+    6774,
+    6780,
+    6781,
+    6773
+   ],
+   "xpPerKill": {
+    "min": 50,
+    "max": 900
+   },
+   "tip": "Scabarites are insectoid creatures, found beyond the Kharidian deserts. They can be extremely dangerous.",
+   "provenance": {
+    "source": "2009Scape",
+    "file": "Server/src/main/content/global/skill/slayer/Tasks.java",
+    "commit": "4082f9d",
+    "enum": "SCABARITES"
+   },
+   "assignedBy": []
+  },
+  {
+   "id": "2009scape-slayer-task-scorpions",
+   "skill": "Slayer",
+   "kind": "task",
+   "ordinal": 70,
+   "key": "SCORPIONS",
+   "name": "Scorpions",
+   "minCombatLevel": 7,
+   "level": 1,
+   "undead": false,
+   "dragon": false,
+   "quest": null,
+   "npcIds": [
+    107,
+    1477,
+    4402,
+    4403,
+    144
+   ],
+   "xpPerKill": {
+    "min": 10,
+    "max": 55
+   },
+   "tip": "Scorpions are almost always poisonous, their hard carapace makes them resistant to crushing and stabbing attacks.",
+   "provenance": {
+    "source": "2009Scape",
+    "file": "Server/src/main/content/global/skill/slayer/Tasks.java",
+    "commit": "4082f9d",
+    "enum": "SCORPIONS"
+   },
+   "assignedBy": [
+    "Turael"
+   ]
+  },
+  {
+   "id": "2009scape-slayer-task-sea-snakes",
+   "skill": "Slayer",
+   "kind": "task",
+   "ordinal": 71,
+   "key": "SEA_SNAKES",
+   "name": "Sea snakes",
+   "minCombatLevel": 1,
+   "level": 1,
+   "undead": false,
+   "dragon": false,
+   "quest": "Royal Trouble",
+   "npcIds": [
+    3939,
+    3940
+   ],
+   "xpPerKill": {
+    "min": 100,
+    "max": 128
+   },
+   "tip": "Sea Snakes are long and slithery with a venomous bite. The larger ones are more poisonous, so keep an eye on your health.",
+   "provenance": {
+    "source": "2009Scape",
+    "file": "Server/src/main/content/global/skill/slayer/Tasks.java",
+    "commit": "4082f9d",
+    "enum": "SEA_SNAKES"
+   },
+   "assignedBy": []
+  },
+  {
+   "id": "2009scape-slayer-task-shade",
+   "skill": "Slayer",
+   "kind": "task",
+   "ordinal": 72,
+   "key": "SHADE",
+   "name": "Shade",
+   "minCombatLevel": 30,
+   "level": 1,
+   "undead": true,
+   "dragon": false,
+   "quest": null,
+   "npcIds": [
+    3617,
+    1250,
+    1241,
+    1246,
+    1248,
+    428,
+    1240
+   ],
+   "xpPerKill": {
+    "min": 38,
+    "max": 110
+   },
+   "tip": "Shades are undead so magic is your best best against them, you can find Shades at Mort'ton.",
+   "provenance": {
+    "source": "2009Scape",
+    "file": "Server/src/main/content/global/skill/slayer/Tasks.java",
+    "commit": "4082f9d",
+    "enum": "SHADE"
+   },
+   "assignedBy": [
+    "Mazchna",
+    "Vannaka"
+   ]
+  },
+  {
+   "id": "2009scape-slayer-task-shadow-warriors",
+   "skill": "Slayer",
+   "kind": "task",
+   "ordinal": 73,
+   "key": "SHADOW_WARRIORS",
+   "name": "Shadow warriors",
+   "minCombatLevel": 1,
+   "level": 1,
+   "undead": false,
+   "dragon": false,
+   "quest": "Legend's Quest",
+   "npcIds": [
+    158
+   ],
+   "xpPerKill": {
+    "min": 67,
+    "max": 67
+   },
+   "tip": "Shadow Warriors are dark and mysterious, they hide in the shadows so be wary of ambushes.",
+   "provenance": {
+    "source": "2009Scape",
+    "file": "Server/src/main/content/global/skill/slayer/Tasks.java",
+    "commit": "4082f9d",
+    "enum": "SHADOW_WARRIORS"
+   },
+   "assignedBy": []
+  },
+  {
+   "id": "2009scape-slayer-task-skeletal-wyvern",
+   "skill": "Slayer",
+   "kind": "task",
+   "ordinal": 74,
+   "key": "SKELETAL_WYVERN",
+   "name": "Skeletal wyvern",
+   "minCombatLevel": 70,
+   "level": 72,
+   "undead": false,
+   "dragon": false,
+   "quest": null,
+   "npcIds": [
+    3068,
+    3069,
+    3070,
+    3071
+   ],
+   "xpPerKill": {
+    "min": 200,
+    "max": 200
+   },
+   "tip": "Skeletal Wyverns are extremely dangerous and they are hard to hit with arrows as they slip right through. To stand a good chance of surviving you'll need some elemental shielding from its icy breath.",
+   "provenance": {
+    "source": "2009Scape",
+    "file": "Server/src/main/content/global/skill/slayer/Tasks.java",
+    "commit": "4082f9d",
+    "enum": "SKELETAL_WYVERN"
+   },
+   "assignedBy": [
+    "Duradel"
+   ]
+  },
+  {
+   "id": "2009scape-slayer-task-skeletons",
+   "skill": "Slayer",
+   "kind": "task",
+   "ordinal": 75,
+   "key": "SKELETONS",
+   "name": "Skeletons",
+   "minCombatLevel": 15,
+   "level": 1,
+   "undead": true,
+   "dragon": false,
+   "quest": null,
+   "npcIds": [
+    90,
+    91,
+    92,
+    93,
+    94,
+    459,
+    1471,
+    1575,
+    1973,
+    2036,
+    2037,
+    2715,
+    2717,
+    3065,
+    3151,
+    3291,
+    3581,
+    3697,
+    3698,
+    3699,
+    3700,
+    3701,
+    3702,
+    3703,
+    3704,
+    3705,
+    3844,
+    3850,
+    3851,
+    4384,
+    4385,
+    4386,
+    5332,
+    5333,
+    5334,
+    5335,
+    5336,
+    5337,
+    5338,
+    5339,
+    5340,
+    5341,
+    5359,
+    5365,
+    5366,
+    5367,
+    5368,
+    5381,
+    5384,
+    5385,
+    5386,
+    5387,
+    5388,
+    5389,
+    5390,
+    5391,
+    5392,
+    5411,
+    5412,
+    5422,
+    6091,
+    6092,
+    6093,
+    6103,
+    6104,
+    6105,
+    6106,
+    6107,
+    6764,
+    6765,
+    6766,
+    6767,
+    6768,
+    2050,
+    2056,
+    2057,
+    1539,
+    7640
+   ],
+   "xpPerKill": {
+    "min": 10,
+    "max": 420
+   },
+   "tip": "Skeletons are undead so magic is your best bet against them, there is even a spell specially for fighting the undead.",
+   "provenance": {
+    "source": "2009Scape",
+    "file": "Server/src/main/content/global/skill/slayer/Tasks.java",
+    "commit": "4082f9d",
+    "enum": "SKELETONS"
+   },
+   "assignedBy": [
+    "Turael",
+    "Mazchna"
+   ]
+  },
+  {
+   "id": "2009scape-slayer-task-spiders",
+   "skill": "Slayer",
+   "kind": "task",
+   "ordinal": 76,
+   "key": "SPIDERS",
+   "name": "Spiders",
+   "minCombatLevel": 1,
+   "level": 1,
+   "undead": false,
+   "dragon": false,
+   "quest": null,
+   "npcIds": [
+    61,
+    1004,
+    1221,
+    1473,
+    1474,
+    63,
+    4401,
+    2034,
+    977,
+    7207,
+    134,
+    1009,
+    59,
+    60,
+    4400,
+    58,
+    62,
+    1478,
+    2491,
+    2492,
+    6376,
+    6377
+   ],
+   "xpPerKill": {
+    "min": 2,
+    "max": 90
+   },
+   "tip": "Spiders are often poisonous, and many varieties are camouflaged too.",
+   "provenance": {
+    "source": "2009Scape",
+    "file": "Server/src/main/content/global/skill/slayer/Tasks.java",
+    "commit": "4082f9d",
+    "enum": "SPIDERS"
+   },
+   "assignedBy": [
+    "Turael"
+   ]
+  },
+  {
+   "id": "2009scape-slayer-task-spirtual-mages",
+   "skill": "Slayer",
+   "kind": "task",
+   "ordinal": 77,
+   "key": "SPIRTUAL_MAGES",
+   "name": "Spirtual mages",
+   "minCombatLevel": 60,
+   "level": 83,
+   "undead": false,
+   "dragon": false,
+   "quest": "Death Plateau",
+   "npcIds": [
+    6221,
+    6231,
+    6257,
+    6278
+   ],
+   "xpPerKill": {
+    "min": 75,
+    "max": 106
+   },
+   "tip": "Spiritual mages can be found in the icy caverns near Trollheim, supporting the cause of their chosen god.",
+   "provenance": {
+    "source": "2009Scape",
+    "file": "Server/src/main/content/global/skill/slayer/Tasks.java",
+    "commit": "4082f9d",
+    "enum": "SPIRTUAL_MAGES"
+   },
+   "assignedBy": [
+    "Chaeldar",
+    "Sumona",
+    "Duradel"
+   ]
+  },
+  {
+   "id": "2009scape-slayer-task-spirtual-rangers",
+   "skill": "Slayer",
+   "kind": "task",
+   "ordinal": 78,
+   "key": "SPIRTUAL_RANGERS",
+   "name": "Spirtual rangers",
+   "minCombatLevel": 60,
+   "level": 63,
+   "undead": false,
+   "dragon": false,
+   "quest": "Death Plateau",
+   "npcIds": [
+    6220,
+    6230,
+    6256,
+    6276
+   ],
+   "xpPerKill": {
+    "min": 89,
+    "max": 130
+   },
+   "tip": "Spiritual rangers can be found in the icy caverns near Trollheim, supporting the cause of their chosen god.",
+   "provenance": {
+    "source": "2009Scape",
+    "file": "Server/src/main/content/global/skill/slayer/Tasks.java",
+    "commit": "4082f9d",
+    "enum": "SPIRTUAL_RANGERS"
+   },
+   "assignedBy": [
+    "Chaeldar"
+   ]
+  },
+  {
+   "id": "2009scape-slayer-task-spirtual-warriors",
+   "skill": "Slayer",
+   "kind": "task",
+   "ordinal": 79,
+   "key": "SPIRTUAL_WARRIORS",
+   "name": "Spirtual warriors",
+   "minCombatLevel": 60,
+   "level": 68,
+   "undead": false,
+   "dragon": false,
+   "quest": "Death Plateau",
+   "npcIds": [
+    6219,
+    6229,
+    6255,
+    6277
+   ],
+   "xpPerKill": {
+    "min": 98,
+    "max": 131
+   },
+   "tip": "Spiritual warriors can be found in the icy caverns near Trollheim, supporting the cause of their chosen god.",
+   "provenance": {
+    "source": "2009Scape",
+    "file": "Server/src/main/content/global/skill/slayer/Tasks.java",
+    "commit": "4082f9d",
+    "enum": "SPIRTUAL_WARRIORS"
+   },
+   "assignedBy": [
+    "Chaeldar",
+    "Sumona"
+   ]
+  },
+  {
+   "id": "2009scape-slayer-task-steel-dragons",
+   "skill": "Slayer",
+   "kind": "task",
+   "ordinal": 80,
+   "key": "STEEL_DRAGONS",
+   "name": "Steel dragons",
+   "minCombatLevel": 85,
+   "level": 1,
+   "undead": false,
+   "dragon": true,
+   "quest": null,
+   "npcIds": [
+    1592,
+    3590
+   ],
+   "xpPerKill": {
+    "min": 210,
+    "max": 210
+   },
+   "tip": "Steel dragons are dangerous and metallic, with steel scales that are far thicker than normal steel armour. As you are an accomplished slayer, I am sure you'll be able to deal with them easily.",
+   "provenance": {
+    "source": "2009Scape",
+    "file": "Server/src/main/content/global/skill/slayer/Tasks.java",
+    "commit": "4082f9d",
+    "enum": "STEEL_DRAGONS"
+   },
+   "assignedBy": [
+    "Duradel"
+   ]
+  },
+  {
+   "id": "2009scape-slayer-task-suqahs",
+   "skill": "Slayer",
+   "kind": "task",
+   "ordinal": 81,
+   "key": "SUQAHS",
+   "name": "Suqahs",
+   "minCombatLevel": 65,
+   "level": 1,
+   "undead": false,
+   "dragon": false,
+   "quest": "Lunar Diplomacy",
+   "npcIds": [
+    4527,
+    4528,
+    4529,
+    4530,
+    4531,
+    4532,
+    4533
+   ],
+   "xpPerKill": {
+    "min": 105,
+    "max": 105
+   },
+   "tip": "Suqahs can only be found on the mystical Lunar Isle. They are capable of melee and magic attacks and often drop hide, teeth and herbs!",
+   "provenance": {
+    "source": "2009Scape",
+    "file": "Server/src/main/content/global/skill/slayer/Tasks.java",
+    "commit": "4082f9d",
+    "enum": "SUQAHS"
+   },
+   "assignedBy": [
+    "Duradel"
+   ]
+  },
+  {
+   "id": "2009scape-slayer-task-terror-dogs",
+   "skill": "Slayer",
+   "kind": "task",
+   "ordinal": 82,
+   "key": "TERROR_DOGS",
+   "name": "Terror dogs",
+   "minCombatLevel": 1,
+   "level": 40,
+   "undead": false,
+   "dragon": false,
+   "quest": "Haunted Mine",
+   "npcIds": [
+    5417,
+    5418
+   ],
+   "xpPerKill": {
+    "min": 82,
+    "max": 87
+   },
+   "tip": "Terror dogs are the personal pets of Tarn Razorlor. Wherever you find him, you will find them. They are bad-tempered and generally unfriendly.",
+   "provenance": {
+    "source": "2009Scape",
+    "file": "Server/src/main/content/global/skill/slayer/Tasks.java",
+    "commit": "4082f9d",
+    "enum": "TERROR_DOGS"
+   },
+   "assignedBy": [
+    "Sumona"
+   ]
+  },
+  {
+   "id": "2009scape-slayer-task-trolls",
+   "skill": "Slayer",
+   "kind": "task",
+   "ordinal": 83,
+   "key": "TROLLS",
+   "name": "Trolls",
+   "minCombatLevel": 60,
+   "level": 1,
+   "undead": false,
+   "dragon": false,
+   "quest": null,
+   "npcIds": [
+    72,
+    3584,
+    1098,
+    1096,
+    1097,
+    1095,
+    1101,
+    1105,
+    1102,
+    1103,
+    1104,
+    1130,
+    1131,
+    1132,
+    1133,
+    1134,
+    1106,
+    1107,
+    1108,
+    1109,
+    1110,
+    1111,
+    1112,
+    1138,
+    1560,
+    1561,
+    1562,
+    1563,
+    1564,
+    1565,
+    1566,
+    1935,
+    1936,
+    1937,
+    1938,
+    1939,
+    1940,
+    1941,
+    1942,
+    3840,
+    3841,
+    3842,
+    3843,
+    3845,
+    1933,
+    1934,
+    1115,
+    1116,
+    1117,
+    1118,
+    1119,
+    1120,
+    1121,
+    1122,
+    1123,
+    1124,
+    391,
+    392,
+    393,
+    394,
+    395,
+    396,
+    5473,
+    5521,
+    5522,
+    5523,
+    5524,
+    5525,
+    5526,
+    5527,
+    5528,
+    5474,
+    5475,
+    5476
+   ],
+   "xpPerKill": {
+    "min": 10,
+    "max": 170
+   },
+   "tip": "Trolls regenerate damage quickly but are still vulnerable to poisons, they usually use crushing weapons.",
+   "provenance": {
+    "source": "2009Scape",
+    "file": "Server/src/main/content/global/skill/slayer/Tasks.java",
+    "commit": "4082f9d",
+    "enum": "TROLLS"
+   },
+   "assignedBy": [
+    "Vannaka",
+    "Chaeldar",
+    "Sumona"
+   ]
+  },
+  {
+   "id": "2009scape-slayer-task-turoths",
+   "skill": "Slayer",
+   "kind": "task",
+   "ordinal": 84,
+   "key": "TUROTHS",
+   "name": "Turoths",
+   "minCombatLevel": 60,
+   "level": 55,
+   "undead": false,
+   "dragon": false,
+   "quest": null,
+   "npcIds": [
+    1622,
+    1611,
+    1623,
+    1626,
+    1627,
+    1628,
+    1629,
+    1630,
+    7800
+   ],
+   "xpPerKill": {
+    "min": 76,
+    "max": 105
+   },
+   "tip": "Turoth are large vicious creatures with thick hides. You'll need a Leaf-Tipped Spear Sword or Battle-axe, Broad Arrows, or a Magic Dart to harm them.",
+   "provenance": {
+    "source": "2009Scape",
+    "file": "Server/src/main/content/global/skill/slayer/Tasks.java",
+    "commit": "4082f9d",
+    "enum": "TUROTHS"
+   },
+   "assignedBy": [
+    "Vannaka",
+    "Chaeldar",
+    "Sumona"
+   ]
+  },
+  {
+   "id": "2009scape-slayer-task-vampires",
+   "skill": "Slayer",
+   "kind": "task",
+   "ordinal": 85,
+   "key": "VAMPIRES",
+   "name": "Vampires",
+   "minCombatLevel": 35,
+   "level": 1,
+   "undead": false,
+   "dragon": false,
+   "quest": null,
+   "npcIds": [
+    1220,
+    1223,
+    1225,
+    6214
+   ],
+   "xpPerKill": {
+    "min": 50,
+    "max": 60
+   },
+   "tip": "Vampires are extremely powerful beings. They feed on the blood of the living so watch out you don't get bitten.",
+   "provenance": {
+    "source": "2009Scape",
+    "file": "Server/src/main/content/global/skill/slayer/Tasks.java",
+    "commit": "4082f9d",
+    "enum": "VAMPIRES"
+   },
+   "assignedBy": [
+    "Mazchna",
+    "Vannaka"
+   ]
+  },
+  {
+   "id": "2009scape-slayer-task-wall-beasts",
+   "skill": "Slayer",
+   "kind": "task",
+   "ordinal": 86,
+   "key": "WALL_BEASTS",
+   "name": "Wall beasts",
+   "minCombatLevel": 1,
+   "level": 35,
+   "undead": false,
+   "dragon": false,
+   "quest": null,
+   "npcIds": [
+    7823
+   ],
+   "xpPerKill": {
+    "min": 105,
+    "max": 105
+   },
+   "tip": "Wall Beasts are really much larger creatures but you'll only see their arms. You'll want something sharp on your head to stop them grabbing you.",
+   "provenance": {
+    "source": "2009Scape",
+    "file": "Server/src/main/content/global/skill/slayer/Tasks.java",
+    "commit": "4082f9d",
+    "enum": "WALL_BEASTS"
+   },
+   "assignedBy": []
+  },
+  {
+   "id": "2009scape-slayer-task-warped-terror-bird",
+   "skill": "Slayer",
+   "kind": "task",
+   "ordinal": 87,
+   "key": "WARPED_TERROR_BIRD",
+   "name": "Warped terror bird",
+   "minCombatLevel": 1,
+   "level": 56,
+   "undead": false,
+   "dragon": false,
+   "quest": "The Path of Glouphrie",
+   "npcIds": [
+    6285,
+    6286,
+    6287,
+    6288,
+    6289,
+    6290,
+    6291,
+    6292,
+    6293,
+    6294,
+    6295,
+    6323,
+    6324,
+    6325,
+    6326,
+    6327,
+    6328,
+    6329,
+    6330,
+    6331,
+    6332,
+    6608
+   ],
+   "xpPerKill": {
+    "min": 72,
+    "max": 308
+   },
+   "tip": "Warped Creatures can supposedly be found within a mysterious dungeon on the eastern edge of the Poison Waste. Be aware that to defeat them, you'll need to purify them in some way.",
+   "provenance": {
+    "source": "2009Scape",
+    "file": "Server/src/main/content/global/skill/slayer/Tasks.java",
+    "commit": "4082f9d",
+    "enum": "WARPED_TERROR_BIRD"
+   },
+   "assignedBy": []
+  },
+  {
+   "id": "2009scape-slayer-task-warped-tortoise",
+   "skill": "Slayer",
+   "kind": "task",
+   "ordinal": 88,
+   "key": "WARPED_TORTOISE",
+   "name": "Warped tortoise",
+   "minCombatLevel": 1,
+   "level": 56,
+   "undead": false,
+   "dragon": false,
+   "quest": "The Path of Glouphrie",
+   "npcIds": [
+    6296,
+    6297
+   ],
+   "xpPerKill": {
+    "min": 87,
+    "max": 148
+   },
+   "tip": "Warped Creatures can supposedly be found within a mysterious dungeon on the eastern edge of the Poison Waste. Be aware that to defeat them, you'll need to purify them in some way.",
+   "provenance": {
+    "source": "2009Scape",
+    "file": "Server/src/main/content/global/skill/slayer/Tasks.java",
+    "commit": "4082f9d",
+    "enum": "WARPED_TORTOISE"
+   },
+   "assignedBy": []
+  },
+  {
+   "id": "2009scape-slayer-task-waterfiends",
+   "skill": "Slayer",
+   "kind": "task",
+   "ordinal": 89,
+   "key": "WATERFIENDS",
+   "name": "Waterfiends",
+   "minCombatLevel": 75,
+   "level": 1,
+   "undead": false,
+   "dragon": false,
+   "quest": null,
+   "npcIds": [
+    5361
+   ],
+   "xpPerKill": {
+    "min": 128,
+    "max": 128
+   },
+   "tip": "Waterfiends are creatures of water, which live under the Baxtorian Lake. Their watery form is well defended against slashing and piercing weapons, so use something blunt.",
+   "provenance": {
+    "source": "2009Scape",
+    "file": "Server/src/main/content/global/skill/slayer/Tasks.java",
+    "commit": "4082f9d",
+    "enum": "WATERFIENDS"
+   },
+   "assignedBy": [
+    "Duradel"
+   ]
+  },
+  {
+   "id": "2009scape-slayer-task-werewolves",
+   "skill": "Slayer",
+   "kind": "task",
+   "ordinal": 90,
+   "key": "WEREWOLVES",
+   "name": "Werewolves",
+   "minCombatLevel": 60,
+   "level": 1,
+   "undead": false,
+   "dragon": false,
+   "quest": null,
+   "npcIds": [
+    6006,
+    6007,
+    6008,
+    6009,
+    6010,
+    6011,
+    6012,
+    6013,
+    6014,
+    6015,
+    6016,
+    6017,
+    6018,
+    6019,
+    6020,
+    6021,
+    6022,
+    6023,
+    6024,
+    6025,
+    6212,
+    6213,
+    6607,
+    6609,
+    6614,
+    6617,
+    6625,
+    6632,
+    6644,
+    6663,
+    6675,
+    6686,
+    6701,
+    6712,
+    6724,
+    6728
+   ],
+   "xpPerKill": {
+    "min": 65,
+    "max": 100
+   },
+   "tip": "Werewolves are feral creatures, they are strong and tough with sharp claws and teeth.",
+   "provenance": {
+    "source": "2009Scape",
+    "file": "Server/src/main/content/global/skill/slayer/Tasks.java",
+    "commit": "4082f9d",
+    "enum": "WEREWOLVES"
+   },
+   "assignedBy": [
+    "Vannaka"
+   ]
+  },
+  {
+   "id": "2009scape-slayer-task-wolves",
+   "skill": "Slayer",
+   "kind": "task",
+   "ordinal": 91,
+   "key": "WOLVES",
+   "name": "Wolves",
+   "minCombatLevel": 20,
+   "level": 1,
+   "undead": false,
+   "dragon": false,
+   "quest": null,
+   "npcIds": [
+    95,
+    96,
+    97,
+    141,
+    142,
+    143,
+    839,
+    1198,
+    1330,
+    1558,
+    1559,
+    1951,
+    1952,
+    1953,
+    1954,
+    1955,
+    1956,
+    4413,
+    4414,
+    6046,
+    6047,
+    6048,
+    6049,
+    6050,
+    6051,
+    6052,
+    6829,
+    6830,
+    7005
+   ],
+   "xpPerKill": {
+    "min": 10,
+    "max": 157
+   },
+   "tip": "Wolves are pack animals, so you'll always find them in groups. Watch out for their bite, it can be nasty.",
+   "provenance": {
+    "source": "2009Scape",
+    "file": "Server/src/main/content/global/skill/slayer/Tasks.java",
+    "commit": "4082f9d",
+    "enum": "WOLVES"
+   },
+   "assignedBy": [
+    "Turael",
+    "Mazchna"
+   ]
+  },
+  {
+   "id": "2009scape-slayer-task-zombies",
+   "skill": "Slayer",
+   "kind": "task",
+   "ordinal": 92,
+   "key": "ZOMBIES",
+   "name": "Zombies",
+   "minCombatLevel": 10,
+   "level": 1,
+   "undead": true,
+   "dragon": false,
+   "quest": null,
+   "npcIds": [
+    73,
+    74,
+    75,
+    76,
+    2060,
+    2714,
+    2863,
+    2866,
+    2869,
+    2878,
+    3622,
+    4392,
+    4393,
+    4394,
+    5293,
+    5294,
+    5295,
+    5296,
+    5297,
+    5298,
+    5299,
+    5300,
+    5301,
+    5302,
+    5303,
+    5304,
+    5305,
+    5306,
+    5307,
+    5308,
+    5309,
+    5310,
+    5311,
+    5312,
+    5313,
+    5314,
+    5315,
+    5316,
+    5317,
+    5318,
+    5319,
+    5320,
+    5321,
+    5322,
+    5323,
+    5324,
+    5325,
+    5326,
+    5327,
+    5328,
+    5329,
+    5330,
+    5331,
+    5375,
+    5376,
+    5377,
+    5378,
+    5379,
+    5380,
+    5393,
+    5394,
+    5395,
+    5396,
+    5397,
+    5398,
+    5399,
+    5400,
+    5401,
+    5402,
+    5403,
+    5404,
+    5405,
+    5406,
+    5407,
+    5408,
+    5409,
+    5410,
+    6099,
+    6100,
+    6131,
+    8149,
+    8150,
+    8151,
+    8152,
+    8153,
+    8159,
+    8160,
+    8161,
+    8162,
+    8163,
+    8164,
+    2044,
+    2045,
+    2046,
+    2047,
+    2048,
+    2049,
+    2050,
+    2051,
+    2052,
+    2053,
+    2054,
+    2055,
+    7641,
+    1465,
+    1466,
+    1467,
+    2837,
+    2838,
+    2839,
+    2840,
+    2841,
+    2842,
+    5629,
+    5630,
+    5631,
+    5632,
+    5633,
+    5634,
+    5635,
+    5636,
+    5637,
+    5638,
+    5639,
+    5640,
+    5641,
+    5642,
+    5643,
+    5644,
+    5645,
+    5646,
+    5647,
+    5648,
+    5649,
+    5650,
+    5651,
+    5652,
+    5653,
+    5654,
+    5655,
+    5656,
+    5657,
+    5658,
+    5659,
+    5660,
+    5661,
+    5662,
+    5663,
+    5664,
+    5665,
+    2843,
+    2844,
+    2845,
+    2846,
+    2847,
+    2848
+   ],
+   "xpPerKill": {
+    "min": 18,
+    "max": 100
+   },
+   "tip": "Zombies are undead so magic is your best bet against them, there is even a spell specially for fighting the undead.",
+   "provenance": {
+    "source": "2009Scape",
+    "file": "Server/src/main/content/global/skill/slayer/Tasks.java",
+    "commit": "4082f9d",
+    "enum": "ZOMBIES"
+   },
+   "assignedBy": [
+    "Turael",
+    "Mazchna"
+   ]
+  }
+ ]
+}

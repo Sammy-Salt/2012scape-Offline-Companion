@@ -1,0 +1,19 @@
+{
+  "formatVersion": 2,
+  "generatedBy": "Pass 17-25 data quality audit",
+  "counts": {
+    "quests": 200,
+    "knowledgeEntities": 16970,
+    "knowledgeEdges": 52672,
+    "searchRecords": 16967
+  },
+  "integrity": {
+    "brokenKnowledgeEdges": 0,
+    "duplicateEntityKeys": 0,
+    "duplicateSearchKeys": 0
+  },
+  "relations": {
+    "drops": 52457,
+    "requires_quest": 215
+  }
+}
