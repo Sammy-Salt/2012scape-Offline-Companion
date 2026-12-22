@@ -32,7 +32,7 @@ assert "permission.INTERNET" not in manifest.read_text(encoding="utf-8")
 
 # --- strings / colours / theme -----------------------------------------------------------------
 strings = RES / "values/strings.xml"
-edit(strings, lambda t: re.sub(r"(<string name=\"(?:app_name|title_activity_main)\">)[^<]*(</string>)", r"\1Gielinor Wayfinder\2", t))
+edit(strings, lambda t: re.sub(r"(<string name=\"(?:app_name|title_activity_main)\">)[^<]*(</string>)", r"\12012Scape Companion\2", t))
 bgxml = RES / "values/ic_launcher_background.xml"
 if bgxml.exists():
     bgxml.write_text('<?xml version="1.0" encoding="utf-8"?>\n<resources>\n    <color name="ic_launcher_background">#17130E</color>\n</resources>\n', encoding="utf-8")

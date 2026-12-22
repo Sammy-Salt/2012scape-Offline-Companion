@@ -6,7 +6,7 @@ R = Path(__file__).resolve().parents[1]
 for gone in ("android/twa-manifest.json", ".github/workflows/build-apk.yml", "site/.well-known/assetlinks.json"):
     assert not (R / gone).exists(), gone
 cfg = json.loads((R / "android-app/capacitor.config.json").read_text())
-assert cfg["appId"] == "com.sammysalt.gielinorwayfinder" and cfg["appName"] == "Gielinor Wayfinder" and cfg["webDir"] == "../site"
+assert cfg["appId"] == "com.sammysalt.offlinecompanion2012" and cfg["appName"] == "2012Scape Companion" and cfg["webDir"] == "../site"
 assert "url" not in cfg.get("server", {}), "a server.url would make the app load live"
 pkg = json.loads((R / "android-app/package.json").read_text())
 assert all(k.startswith("@capacitor/") for k in {**pkg["dependencies"], **pkg["devDependencies"]})

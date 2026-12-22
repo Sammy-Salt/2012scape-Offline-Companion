@@ -16,12 +16,12 @@
       "bytes": 511
     },
     ".github/workflows/build-android-app.yml": {
-      "sha256": "8232ad6d1c85d3a68641ff87d96a7b06439bc652c32e5251c3f948e63f84384e",
-      "bytes": 8389
+      "sha256": "3d871c07e50c7c62552b06a57267b462e2ea044580a61ed929e680ac97116680",
+      "bytes": 8400
     },
     ".github/workflows/ci.yml": {
-      "sha256": "91b4512f99ad5253b3e604c3237be4ed165cc4c534bc16a94bc35686f4689b38",
-      "bytes": 1575
+      "sha256": "b7b03c7188d235d9b8d9fe2d133f2cad18f8db4eda3694b559c3c11fe635477b",
+      "bytes": 1576
     },
     ".github/workflows/deploy-pages.yml": {
       "sha256": "b6eb2d37b0cd28972edeb9b02bd8447a5927b3fbe3abaaa744ab45ac1a0062e4",
@@ -52,20 +52,20 @@
       "bytes": 23
     },
     "android-app/capacitor.config.json": {
-      "sha256": "81e040ea0fa20b38b1898efba0bb0cfdade06e5461fc5a332d0c5225da6e7497",
-      "bytes": 240
+      "sha256": "261e9f7321ab93048b9759f049a4801a41af76b90f92856cba3995c90b4a8b38",
+      "bytes": 244
     },
     "android-app/package.json": {
-      "sha256": "203efb3dcb8ee5c90771e4853c5895085415c4e095b48815ed1c3a21d490622b",
-      "bytes": 341
+      "sha256": "41663454cfb644a2ee4e376b05777aab96af04739206278170b598d8f68e6919",
+      "bytes": 346
     },
     "android-app/scripts/apply_android_overrides.py": {
-      "sha256": "f9002d9b4868c9f820632290b6a35ac4d33bfb2791761193828e84a35faa7997",
-      "bytes": 4489
+      "sha256": "09116634a3b19658235e3633aa1e9c80049b4da729a20103e8f26aa30136212b",
+      "bytes": 4490
     },
     "android-app/scripts/smoke_test.sh": {
-      "sha256": "8ade80969ecf43affb3612252423497b2917142338312589ba4fb108326bdb78",
-      "bytes": 1638
+      "sha256": "0ccded192ae9561e208e120235bdeacc3001506d8cac67f3edc94ed6b00d450c",
+      "bytes": 1641
     },
     "android-app/scripts/webview_diag.js": {
       "sha256": "34375f7c608aa73fd0ca1a930e3119676436fbf629bee60a7f3b6c7b692ca9b0",
@@ -227,6 +227,10 @@
       "sha256": "240141f5fd82545b918f0d9af98425ea395bdfddb8a66ed0e79d83540dc61ccb",
       "bytes": 667
     },
+    "docs/data/DARKAN_DATA_AUDIT_2026-12-22.md": {
+      "sha256": "860c6a663bb7b16c9cd23b45e9a543488e1681304da73a52f210f36edafd374a",
+      "bytes": 3917
+    },
     "docs/data/DATA_ARCHITECTURE.md": {
       "sha256": "9dd2171587e1ea021b1451ebadc694fb7bf7ec997ae7f1fbdb0ef0e1c1973fbc",
       "bytes": 696
@@ -276,16 +280,20 @@
       "bytes": 2086
     },
     "docs/decisions/ADR-0007-OFFLINE-ANDROID-APP.md": {
-      "sha256": "9822fa947cd1e1d9dde2ee7e5921c7631cf0917f8105fe7a48d7f1513f77d277",
-      "bytes": 2673
+      "sha256": "2d5cc7c33107660a03c4c999d1962599a9b0dfc7399d461423097190117211ff",
+      "bytes": 2674
+    },
+    "docs/decisions/ADR-0008-2012SCAPE-SOURCE-PRECEDENCE.md": {
+      "sha256": "e9d0c5def21f4cefef6b7d40819c025875d98dce26b691be1617f11e3a714140",
+      "bytes": 1288
     },
     "docs/development/AI_CHANGE_PROTOCOL.md": {
       "sha256": "9b7154a5ded7f84683ee7dc484dc69cf8f136644e4948ceb44284a03e255016f",
       "bytes": 5073
     },
     "docs/development/ANDROID_APK.md": {
-      "sha256": "b73cb66e156440c6816a66812b25b569bf95d8bab98fbb8d11fa70d8a102907d",
-      "bytes": 1976
+      "sha256": "615e71af17ff4ea70297062e4cc26a722c93f29d1738d8f520c0fc897edb33c2",
+      "bytes": 1982
     },
     "docs/development/DEVELOPMENT.md": {
       "sha256": "793e2bef48e9280e8ac0c31d4a643fc3d20df52fa3db9e3c8569be92ea8f8e92",
@@ -147468,8 +147476,8 @@
       "bytes": 767
     },
     "tests/test_pass31_82.py": {
-      "sha256": "4a5cc53d47e4c369b6ce98fa06090fa3c1971a8ce3c4c4624634fa9a02154209",
-      "bytes": 1722
+      "sha256": "edf20c4671a902677ef4c23fed0f710aa2cc34b1dc975b815a3dfeafa6d89276",
+      "bytes": 1726
     },
     "tests/test_pass31_83.py": {
       "sha256": "42a5c3edd82f647f28b9caeb825f04f49ccf071ae6a0b97f21dafafb71564f4b",

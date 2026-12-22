@@ -1,4 +1,4 @@
-name: Gielinor Wayfinder CI
+name: 2012Scape Companion CI
 
 on:
   push:

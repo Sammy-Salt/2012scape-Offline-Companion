@@ -5,7 +5,7 @@
 
 ## Context
 
-The first APK was a thin Trusted Web Activity that opened the GitHub Pages site in Chrome. It needed a connection to load, depended on Chrome and the browser service worker for offline use, and showed browser install behaviour. The owner asked for a real app named Gielinor Wayfinder that works fully offline, with no browser PWA behaviour and no live connection.
+The first APK was a thin Trusted Web Activity that opened the GitHub Pages site in Chrome. It needed a connection to load, depended on Chrome and the browser service worker for offline use, and showed browser install behaviour. The owner asked for a real app named 2012Scape Companion that works fully offline, with no browser PWA behaviour and no live connection.
 
 ## Decision
 

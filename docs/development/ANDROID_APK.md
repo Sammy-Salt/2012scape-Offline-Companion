@@ -1,12 +1,12 @@
 # Android app (offline)
 
-Gielinor Wayfinder ships as a native Android app that contains the whole site. It needs no internet, no browser and no install from a web page. See ADR-0007.
+2012Scape Companion ships as a native Android app that contains the whole site. It needs no internet, no browser and no install from a web page. See ADR-0007.
 
 ## Get the app
 
-1. Open the repository's **Releases** page and download `Gielinor-Wayfinder-<version>.apk` from the newest `app-v…` release.
+1. Open the repository's **Releases** page and download `2012Scape-Companion-<version>.apk` from the newest `app-v…` release.
 2. On the phone, allow installs from the browser or file manager when asked, open the file and install.
-3. The app appears as **Gielinor Wayfinder**. Later releases install over the top and keep your saved player data.
+3. The app appears as **2012Scape Companion**. Later releases install over the top and keep your saved player data.
 
 If an older web-wrapper build (version 1.x TWA) is installed, uninstall it once first: it was signed with a different key.
 
@@ -18,7 +18,7 @@ If an older web-wrapper build (version 1.x TWA) is installed, uninstall it once 
 
 ## What the workflow checks
 
-Package name `com.sammysalt.gielinorwayfinder`, app name, version, no `INTERNET` permission, `index.html` and map tiles inside the APK, then install, launch and render of the Home page on an Android 34 emulator.
+Package name `com.sammysalt.offlinecompanion2012`, app name, version, no `INTERNET` permission, `index.html` and map tiles inside the APK, then install, launch and render of the Home page on an Android 34 emulator.
 
 ## Layout
 

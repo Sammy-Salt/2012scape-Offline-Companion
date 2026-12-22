@@ -1,6 +1,6 @@
 {
-  "appId": "com.sammysalt.gielinorwayfinder",
-  "appName": "Gielinor Wayfinder",
+  "appId": "com.sammysalt.offlinecompanion2012",
+  "appName": "2012Scape Companion",
   "webDir": "../site",
   "android": {
     "allowMixedContent": false,

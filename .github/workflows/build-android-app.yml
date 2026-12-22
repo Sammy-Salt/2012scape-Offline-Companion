@@ -1,19 +1,19 @@
 name: Build Android app (offline)
 
-# Builds the native, fully offline Gielinor Wayfinder app: the whole `site/` folder is bundled
+# Builds the native, fully offline 2012Scape Companion app: the whole `site/` folder is bundled
 # inside the APK (Capacitor), the app has no network permission, and nothing is loaded from a server.
 
 on:
   workflow_dispatch:
     inputs:
       version_name:
-        description: "Version name (e.g. 1.2.0)"
+        description: "Version name (e.g. 0.1.0)"
         required: true
-        default: "1.2.0"
+        default: "0.1.0"
       version_code:
         description: "Version code (integer, must grow with every release)"
         required: true
-        default: "3"
+        default: "1"
       debug_web:
         description: "Allow web view debugging and run the item-page diagnostic (test builds only; never publish these)"
         required: true
@@ -108,7 +108,7 @@ jobs:
           fi
           IN="$(find android-app/android/app/build/outputs/apk/release -name '*.apk' | head -1)"
           test -s "$IN"
-          OUT="Gielinor-Wayfinder-${VERSION_NAME}.apk"
+          OUT="2012Scape-Companion-${VERSION_NAME}.apk"
           "$BT/zipalign" -p -f 4 "$IN" aligned.apk
           "$BT/apksigner" sign --ks "$KS" --ks-pass "pass:$PASS" --ks-key-alias "$ALIAS" --out "$OUT" aligned.apk
           "$BT/apksigner" verify --print-certs "$OUT" | head -4
@@ -124,10 +124,10 @@ jobs:
           BT="$ANDROID_HOME/build-tools/34.0.0"
           "$BT/aapt2" dump badging "$APK" > badging.txt
           head -3 badging.txt
-          grep -q "package: name='com.sammysalt.gielinorwayfinder'" badging.txt
+          grep -q "package: name='com.sammysalt.offlinecompanion2012'" badging.txt
           grep -q "versionName='$VERSION_NAME'" badging.txt
           grep -q "versionCode='$VERSION_CODE'" badging.txt
-          grep -q "application-label:'Gielinor Wayfinder'" badging.txt
+          grep -q "application-label:'2012Scape Companion'" badging.txt
           if grep -q "uses-permission: name='android.permission.INTERNET'" badging.txt; then echo "APK requests INTERNET"; exit 1; fi
           unzip -l "$APK" | grep -c "assets/public/" | xargs echo "bundled asset files:"
           unzip -l "$APK" | grep -q "assets/public/index.html"
@@ -140,7 +140,7 @@ jobs:
 
       - uses: actions/upload-artifact@v4
         with:
-          name: gielinor-wayfinder-apk
+          name: 2012scape-companion-apk
           path: ${{ env.APK }}
           if-no-files-found: error
           retention-days: 14
@@ -154,7 +154,7 @@ jobs:
 
       - uses: actions/download-artifact@v4
         with:
-          name: gielinor-wayfinder-apk
+          name: 2012scape-companion-apk
           path: apk
 
       - name: Enable KVM
@@ -194,7 +194,7 @@ jobs:
     steps:
       - uses: actions/download-artifact@v4
         with:
-          name: gielinor-wayfinder-apk
+          name: 2012scape-companion-apk
           path: apk
 
       - name: Publish release
@@ -206,5 +206,5 @@ jobs:
           TAG="app-v${VERSION_NAME}"
           gh release delete "$TAG" --repo "$GITHUB_REPOSITORY" --yes --cleanup-tag 2>/dev/null || true
           gh release create "$TAG" apk/*.apk --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" \
-            --title "Gielinor Wayfinder ${VERSION_NAME}" \
-            --notes "Offline Android app. The whole site is inside the APK: no internet permission, no browser, no install from a web page. Allow installs from this source, open the file, and it appears as Gielinor Wayfinder. Updates install over the top of earlier versions from this workflow."
+            --title "2012Scape Companion ${VERSION_NAME}" \
+            --notes "Offline Android app. The whole site is inside the APK: no internet permission, no browser, no install from a web page. Allow installs from this source, open the file, and it appears as 2012Scape Companion. Updates install over the top of earlier versions from this workflow."

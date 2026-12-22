@@ -1,8 +1,8 @@
 {
-  "name": "gielinor-wayfinder-android",
+  "name": "offline-companion-2012-android",
   "version": "1.0.0",
   "private": true,
-  "description": "Native Android shell that bundles the Gielinor Wayfinder site for fully offline use.",
+  "description": "Native Android shell that bundles the 2012Scape Companion site for fully offline use.",
   "dependencies": {
     "@capacitor/android": "^6.2.0",
     "@capacitor/core": "^6.2.0"

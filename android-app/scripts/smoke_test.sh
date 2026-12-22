@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Install the built APK on a running emulator, start it, and check that the site renders from the bundled files.
 set -uo pipefail
-APK="$1"; PKG=com.sammysalt.gielinorwayfinder
+APK="$1"; PKG=com.sammysalt.offlinecompanion2012
 fail() { echo "SMOKE FAIL: $*"; adb logcat -d -s chromium:E AndroidRuntime:E Capacitor:V Capacitor/Console:V 2>/dev/null | tail -60; exit 1; }
 
 adb install -r -g "$APK" || fail "install failed"
