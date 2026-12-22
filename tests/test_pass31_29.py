@@ -14,9 +14,9 @@ def expected_display(n,d):
     return f'1/{value}'
 
 release=json.loads((S/'release.json').read_text())
-chk(release['release']=='PASS31.83','release mismatch')
+chk(release['release']=='PASS31.84','release mismatch')
 chk(release['buildId'] in (S/'sw.js').read_text(),'SW build mismatch')
-chk('gielinor-wayfinder-pass31.83-20261108-1' in (S/'sw.js').read_text(),'cache namespace mismatch')
+chk('gielinor-wayfinder-pass31.84-20261108-1' in (S/'sw.js').read_text(),'cache namespace mismatch')
 chk('?v=42' in (S/'js/bootstrap.js').read_text(),'loader version mismatch')
 
 # Representative exact rates, including integer, finite decimal, repeating decimal,
@@ -54,4 +54,4 @@ for p in S.rglob('*.json'):
     try: json.loads(p.read_text())
     except Exception as e: chk(False,f'JSON: {p}: {e}')
 
-print(f'PASS31.83 drop display tests: exactDisplaysChecked={checked} format=1/X canonical=PASS runtime=PASS syntax=PASS')
+print(f'PASS31.84 drop display tests: exactDisplaysChecked={checked} format=1/X canonical=PASS runtime=PASS syntax=PASS')

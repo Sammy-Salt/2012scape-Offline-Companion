@@ -1,0 +1,1 @@
+window.WAYFINDER_LAYERS={"surface":{"dir":"data/map2012/surface","yOffset":128,"minX":26,"maxX":64,"minY":39,"maxY":64,"zoomMax":7,"start":[3222,3218]},"underground":{"dir":"data/map2012/underground","yOffset":256,"minX":35,"maxX":59,"minY":141,"maxY":162,"zoomMax":7,"start":[3170,9570]}};

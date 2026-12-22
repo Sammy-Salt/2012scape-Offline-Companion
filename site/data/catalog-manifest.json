@@ -32,8 +32,8 @@
     "relationships/index.json",
     "sources/2009scape/drop_tables.json"
   ],
-  "release": "PASS31.83",
-  "buildId": "pass31.83-20261108-1",
+  "release": "PASS31.84",
+  "buildId": "pass31.84-20261108-1",
   "generatedFrom": "PASS31.27 architecture/data-integrity polish",
   "displayViews": {
     "monsters": {

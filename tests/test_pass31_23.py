@@ -9,8 +9,8 @@ def check(condition, message):
         raise AssertionError(message)
 
 release = (S / "release.json").read_text()
-check(any(f'\"release\": \"PASS31.{v}\"' in release for v in (24,25,26,27,28,29,30,34,35,36,39,40,41,42,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,76,77,78,79,80,81,82,83,83)), "release mismatch")
-check('pass31.83-' in release, "build ID missing")
+check(any(f'\"release\": \"PASS31.{v}\"' in release for v in (24,25,26,27,28,29,30,34,35,36,39,40,41,42,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,76,77,78,79,80,81,82,83,84,83)), "release mismatch")
+check('pass31.84-' in release, "build ID missing")
 
 shell = (S / "js/core/shell.js").read_text()
 check('document.getElementById("site-nav")' in shell, "shell must use existing nav")

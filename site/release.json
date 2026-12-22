@@ -1,8 +1,8 @@
 {
   "product": "Gielinor Wayfinder",
-  "release": "PASS31.83",
-  "buildId": "pass31.83-20261108-1",
-  "cacheNamespace": "gielinor-wayfinder-pass31.83-20261108-1",
+  "release": "PASS31.84",
+  "buildId": "pass31.84-20261108-1",
+  "cacheNamespace": "gielinor-wayfinder-pass31.84-20261108-1",
   "canonicalEntrypoint": "js/local-loader.js",
   "loaderVersion": "42",
   "bootstrap": "js/bootstrap.js",

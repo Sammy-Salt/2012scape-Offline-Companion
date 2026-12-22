@@ -136,7 +136,7 @@ jobs:
           unzip -l "$APK" | grep -m3 "relationships/items/"
           # AGP stores .gz assets decompressed without the extension; the app fetches that name when native.
           test "$(unzip -l "$APK" | grep -c 'assets/public/data/relationships/items/.*\.json$')" -gt 500
-          unzip -l "$APK" | grep -q "assets/public/data/map/assets/0/8/35/31.png"
+          unzip -l "$APK" | grep -q "assets/public/data/map2012/surface/7/50/77.png"
 
       - uses: actions/upload-artifact@v4
         with:
