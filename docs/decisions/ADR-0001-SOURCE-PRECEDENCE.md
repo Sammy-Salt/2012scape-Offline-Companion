@@ -1,6 +1,6 @@
 # ADR-0001: Source Precedence
 
-**Status:** Accepted
+**Status:** Superseded by ADR-0008 (2026-12-22) for this 2012Scape repository; kept as history of the 2009Scape original.
 
 ## Decision
 

@@ -23,7 +23,7 @@ For **every change**, every time:
 - Keep code modular, standardized, human-readable, and consistent with surrounding code.
 - Make the smallest coherent change that satisfies the task.
 - Preserve the offline-first architecture unless the user explicitly changes that requirement.
-- Preserve source precedence: **2009Scape first, OSRS Wiki second, unknown when unresolved**.
+- Preserve source precedence (ADR-0008): **Darkan world-server data (2012Scape, build 727) first, 2012-era RuneScape Wiki second, unknown when unresolved**. Legacy 2009Scape data is being removed page by page.
 - Never reintroduce Ragger or other retired/untrusted production data.
 - Update every affected permanent document, feature contract, data contract, ADR, test, and PASS/release record.
 - If a decision changes architecture, create or update an ADR rather than hiding the decision in code comments.

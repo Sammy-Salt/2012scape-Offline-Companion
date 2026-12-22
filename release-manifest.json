@@ -32,12 +32,12 @@
       "bytes": 243
     },
     "AGENTS.md": {
-      "sha256": "17921130ab69a47409ae339da5dbf919023b0b13c78e0186d441edaed0d606cf",
-      "bytes": 2782
+      "sha256": "7e8ed5c914d8be54c24d181b2141643f50190bcf6372040d80e79f5cac4458c3",
+      "bytes": 2898
     },
     "CLAUDE.md": {
-      "sha256": "fd2b20dbd0abc3261484f356bfc903654734c78ca08bffb5330ce4cfcaa8e34c",
-      "bytes": 626
+      "sha256": "a6aea4d18eeecd570249986bdd78a12cfe4d2964808f0b1552918e363e9a25cb",
+      "bytes": 660
     },
     "CONTRIBUTING.md": {
       "sha256": "2dc8f083f07abc602f1cfdec75871f0e31eb7c171c25e437f95085e18ea46a3d",
@@ -228,8 +228,8 @@
       "bytes": 667
     },
     "docs/data/DARKAN_DATA_AUDIT_2026-12-22.md": {
-      "sha256": "860c6a663bb7b16c9cd23b45e9a543488e1681304da73a52f210f36edafd374a",
-      "bytes": 3917
+      "sha256": "4e7a80ad55a87f2d7855e4ecc8176156c68992a8ec6b55e078bdcb6e297e7537",
+      "bytes": 4645
     },
     "docs/data/DATA_ARCHITECTURE.md": {
       "sha256": "9dd2171587e1ea021b1451ebadc694fb7bf7ec997ae7f1fbdb0ef0e1c1973fbc",
@@ -256,8 +256,8 @@
       "bytes": 575
     },
     "docs/decisions/ADR-0001-SOURCE-PRECEDENCE.md": {
-      "sha256": "0d9d90c2bb5d904fb135d8f8f8a8e549a7019bb726c8c74c7b2c29947b78168f",
-      "bytes": 355
+      "sha256": "9693e9001e438b175ba9190005fbb355d431230098d8ec577e743a2f562d0453",
+      "bytes": 456
     },
     "docs/decisions/ADR-0002-ITEM-STANDALONE-STABILIZATION.md": {
       "sha256": "4ed2418eef0bd00fd406221aab9c3ba38b256e0c32f0f253ef4aa96f492fb374",
@@ -284,8 +284,8 @@
       "bytes": 2674
     },
     "docs/decisions/ADR-0008-2012SCAPE-SOURCE-PRECEDENCE.md": {
-      "sha256": "e9d0c5def21f4cefef6b7d40819c025875d98dce26b691be1617f11e3a714140",
-      "bytes": 1288
+      "sha256": "cd737ea1d5e74aa0e5611ff831cc75ccbae0353aaced52d1f37ab721b4eabf40",
+      "bytes": 1274
     },
     "docs/development/AI_CHANGE_PROTOCOL.md": {
       "sha256": "9b7154a5ded7f84683ee7dc484dc69cf8f136644e4948ceb44284a03e255016f",

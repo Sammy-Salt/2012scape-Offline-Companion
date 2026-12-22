@@ -53,3 +53,9 @@ The Darkan world server is GPL-3.0. The app is for personal use and is not distr
 - Get the 2.0.x data: either allow gitlab.com for the session or upload a zip of the GitLab repository's `data/` folder.
 - Decide how to get map tiles (cache render versus simplified map).
 - Confirm whether the RuneScape Wiki (2012 era) may be used as the secondary source.
+
+## Update – same day (GitLab access, cache)
+
+- Policy approved: ADR-0008 accepted.
+- The session reads GitLab only through a connector, not from the shell. Newest Darkan data is `darkanrs/world-server` tag `2.0.12` (default branch `dev`); the same `data/` folders exist (areas, items, map, music, npcs, partyroom). Files must be fetched one at a time through the connector.
+- The game cache is `darkanrs/cache` (default branch `dev`): a standard RuneScape cache, `main_file_cache.dat2` is **876 MB in Git LFS** and cannot be read through the connector. Map tiles from the cache therefore need the cache file inside the sandbox (upload, or allow `gitlab.com` for the shell; the Free plan only allows package-manager domains).

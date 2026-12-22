@@ -1,6 +1,6 @@
 # ADR-0008: Source precedence for the 2012Scape companion
 
-- Status: **proposed** (awaiting owner approval; `AGENTS.md` and ADR-0001 still describe the 2009Scape policy until this is accepted)
+- Status: **accepted** (2026-12-22, approved by the owner). `AGENTS.md`, `CLAUDE.md` and ADR-0001 are updated to match.
 - Date: 2026-12-22
 
 ## Context
